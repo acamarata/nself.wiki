@@ -1,4 +1,4 @@
-# nself Documentation
+# Nself Documentation
 
 > **Comprehensive documentation for nself - Self-Hosted Infrastructure Manager**
 
