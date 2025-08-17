@@ -25,15 +25,9 @@ Your complete backend is now running! 🎉
 ## 📖 Documentation Overview
 
 ### Getting Started
-- **[[Commands Reference|COMMANDS]]** - All available commands and usage
 - **[[Examples|EXAMPLES]]** - Complete command examples with real outputs
 - **[[API Reference|API]]** - Comprehensive command reference
 - **[[Troubleshooting|TROUBLESHOOTING]]** - Solve common issues
-
-### Roadmap & Planning
-- **[[Development Roadmap|ROADMAP]]** - See what's coming next
-- **[[v0.3.9 Plans|v0.3.9]]** - Admin UI, Deploy, Search features
-- **[[v0.4.0 Plans|v0.4.0]]** - Public release preparations
 
 ### Configuration & Setup
 - **[[Environment Configuration|ENVIRONMENT_CONFIGURATION]]** - Configure your deployment
@@ -130,4 +124,4 @@ See [LICENSE](https://github.com/acamarata/nself/blob/main/LICENSE) for details.
 
 ---
 
-**Current Version**: v0.3.8 | **Last Updated**: August 2025
+**Current Version**: v0.3.2-alpha | **Last Updated**: August 2025
