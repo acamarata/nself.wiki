@@ -2,9 +2,17 @@
 
 ## 🏠 Overview
 * [[Home|Home]]
+* [[Commands|COMMANDS]]
 * [[API Reference|API]]
 * [[Examples|EXAMPLES]]
 * [[Troubleshooting|TROUBLESHOOTING]]
+
+## 📋 Roadmap
+* [[Development Roadmap|ROADMAP]]
+* [[Current (v0.3.8)|ROADMAP#current-v038]]
+* [[Developing (v0.3.9)|v0.3.9]]
+* [[Pending (v0.4.0)|v0.4.0]]
+* [[Beyond (Future)|ROADMAP#beyond-future]]
 
 ## 🚀 Getting Started
 * [[Environment Config|ENVIRONMENT_CONFIGURATION]]
@@ -20,13 +28,14 @@
 ## 📚 Development
 * [[Testing Strategy|TESTING_STRATEGY]]
 * [[Refactoring|REFACTORING_ROADMAP]]
-* [[Release Checklist|RELEASE_CHECKLIST]]
+* [[Release Process|RELEASE_PROCESS]]
+* [[Release Guide|RELEASE_GUIDE]]
 
 ## 📋 Reference
 * [[Changelog|CHANGELOG]]
 * [[Releases|RELEASES]]
-* [[Migration 0.2.x→0.3.0|MIGRATION_0.2.x_to_0.3.0]]
+* [[Migration Guides|MIGRATION_0.2.x_to_0.3.0]]
 
 ---
 
-**v0.3.3** | [GitHub](https://github.com/acamarata/nself)
+**v0.3.8** | [GitHub](https://github.com/acamarata/nself)

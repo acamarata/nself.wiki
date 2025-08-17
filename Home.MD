@@ -17,7 +17,7 @@ nself init
 nself build
 
 # Start everything
-nself up
+nself start
 ```
 
 Your complete backend is now running! 🎉
@@ -25,9 +25,17 @@ Your complete backend is now running! 🎉
 ## 📖 Documentation Overview
 
 ### Getting Started
+- **[[Commands Reference|COMMANDS]]** - All available commands and usage
 - **[[Examples|EXAMPLES]]** - Complete command examples with real outputs
 - **[[API Reference|API]]** - Comprehensive command reference
 - **[[Troubleshooting|TROUBLESHOOTING]]** - Solve common issues
+
+### Roadmap & Planning
+- **[[Development Roadmap|ROADMAP]]** - Complete development roadmap
+  - **[[Current (v0.3.8)|ROADMAP#current-v038]]** - What's available now
+  - **[[Developing (v0.3.9)|v0.3.9]]** - Admin UI, Deploy, Search
+  - **[[Pending (v0.4.0)|v0.4.0]]** - Public release preparations
+  - **[[Beyond (Future)|ROADMAP#beyond-future]]** - Long-term vision
 
 ### Configuration & Setup
 - **[[Environment Configuration|ENVIRONMENT_CONFIGURATION]]** - Configure your deployment
@@ -73,8 +81,8 @@ Your complete backend is now running! 🎉
 |---------|-------------|
 | `nself init` | Initialize a new project |
 | `nself build` | Build infrastructure and images |
-| `nself up` | Start all services |
-| `nself down` | Stop all services |
+| `nself start` | Start all services |
+| `nself stop` | Stop all services |
 | `nself status` | Check service health |
 | `nself logs` | View service logs |
 | `nself doctor` | Run diagnostics |
@@ -124,4 +132,4 @@ See [LICENSE](https://github.com/acamarata/nself/blob/main/LICENSE) for details.
 
 ---
 
-**Current Version**: v0.3.2-alpha | **Last Updated**: August 2025
+**Current Version**: v0.3.8 | **Last Updated**: August 2025
