@@ -1458,8 +1458,8 @@ For cloud-specific deployment patterns, see [Cloud Provider Deployment Guide](CL
 ## See Also
 
 - [Custom Services Overview](../services/SERVICES_CUSTOM.md)
-- [Service Templates](../services/SERVICE_TEMPLATES.md)
+- [Service Templates](../services/SERVICE-TEMPLATES.md)
 - [Production Deployment](PRODUCTION-DEPLOYMENT.md)
 - [Cloud Providers](CLOUD-PROVIDERS.md)
 - [Kubernetes Management](../commands/INFRA.md)
-- [Monitoring Bundle](../services/MONITORING_BUNDLE.md)
+- [Monitoring Bundle](../services/MONITORING-BUNDLE.md)

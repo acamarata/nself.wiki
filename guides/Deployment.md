@@ -800,7 +800,7 @@ pgbench -c 10 -j 2 -t 1000 myapp
 ---
 
 **Next Steps:**
-- [Monitoring Guide](Monitoring) - Set up comprehensive monitoring
-- [Security Guide](Security) - Additional security measures
-- [Backup Guide](Backup-Guide) - Detailed backup strategies
-- [Scaling Guide](Scaling) - Scale your deployment
+- [Monitoring Guide](MONITORING-COMPLETE.md) - Set up comprehensive monitoring
+- [Security Guide](SECURITY.md) - Additional security measures
+- [Backup Guide](BACKUP_GUIDE.md) - Detailed backup strategies
+- [Scaling Guide](../deployment/PRODUCTION-DEPLOYMENT.md) - Scale your deployment

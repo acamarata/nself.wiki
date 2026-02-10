@@ -34,7 +34,7 @@ done
 
 ```bash
 # Run complete test suite (855+ tests)
-bash src/tests/run-all-tests.sh
+bash src/tests/run-tests.sh
 ```
 
 ---
@@ -197,7 +197,7 @@ bash src/tests/integration/test-billing-comprehensive.sh
 bash src/tests/integration/test-billing-comprehensive.sh
 
 # Run full test suite
-bash src/tests/run-all-tests.sh
+bash src/tests/run-tests.sh
 ```
 
 ---
@@ -281,7 +281,7 @@ A: Yes, test files are independent and can run in parallel.
 A: Check for platform-specific differences (macOS vs Linux). All tests should be cross-platform.
 
 **Q: How do I add a new test suite?**
-A: Copy an existing comprehensive test file, update the test functions, and add to run-all-tests.sh.
+A: Copy an existing comprehensive test file, update the test functions, and add to run-all-tests.sh (invoked via run-tests.sh).
 
 ---
 

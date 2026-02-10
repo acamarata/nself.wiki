@@ -4,13 +4,14 @@
 
 The definitive guide to all nself commands, organized by logical categories with examples, cross-references, and migration guidance.
 
-**BREAKING CHANGES:** v1.0 consolidates 79 commands → 31 top-level commands for better organization and discoverability. See [Migration Guide](#migration-from-v09x) below.
+**BREAKING CHANGES:** v1.0 consolidates legacy command sprawl into a 32-command canonical runtime surface (31 grouped domains + `destroy`). See [Migration Guide](#migration-from-v09x) below.
 
 ---
 
 ## Table of Contents
 
 - [Command Tree Overview](#command-tree-overview)
+- [SPORT Command Matrix](SPORT-COMMAND-MATRIX.md)
 - [Quick Start](#quick-start)
 - [Core Commands](#core-commands)
 - [Database Commands](#database-commands)
@@ -38,10 +39,10 @@ The definitive guide to all nself commands, organized by logical categories with
 
 ## Command Tree Overview (v1.0)
 
-**BREAKING CHANGES:** Commands consolidated from 79 → 31 top-level commands.
+**BREAKING CHANGES:** Commands consolidated into 31 primary domains + `destroy` (32 runtime canonical commands).
 
 ```
-nself (31 commands)
+nself (32 runtime canonical commands)
 │
 ├── Core (5)
 │   ├── init                    # Initialize project
@@ -66,6 +67,9 @@ nself (31 commands)
 │   ├── metrics                 # Metrics & profiling
 │   ├── history                 # Audit trail
 │   └── audit                   # Audit logging
+│
+├── Infrastructure Safety (1)
+│   └── destroy                 # Safe infra teardown
 │
 └── Other (11)
     ├── db                      # Database (11 subcommands)
@@ -141,9 +145,10 @@ nself (31 commands)
         └── list/install/remove/update/updates/refresh/status/create/<plugin>
 ```
 
-**Total: 31 top-level commands with 285+ subcommands**
+**Total: 32 runtime canonical commands with 285+ subcommands**
 
 **For complete details:** See [COMMAND-TREE-V1.md](./COMMAND-TREE-V1.md)
+**Runtime no-gap matrix:** See [SPORT-COMMAND-MATRIX.md](SPORT-COMMAND-MATRIX.md)
 
 ---
 
@@ -2935,7 +2940,7 @@ nself plugin shopify customers list
 nself plugin shopify webhook status
 ```
 
-**See:** [PLUGIN.md](PLUGIN.md), [Plugin Directory](../plugins/)
+**See:** [PLUGIN.md](PLUGIN.md), [Plugin Directory](../plugins/index.md)
 
 ---
 

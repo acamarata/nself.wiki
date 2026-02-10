@@ -712,7 +712,7 @@ nself service scaffold worker --template bullmq-ts --port 3102
 
 ## See Also
 
-- [Custom Services Guide](./CUSTOM-SERVICES.md)
-- [Template Reference](../reference/TEMPLATES.md)
-- [Service Configuration](../configuration/SERVICES.md)
-- [Architecture Patterns](../architecture/MICROSERVICES.md)
+- [Custom Services Guide](../services/SERVICES_CUSTOM.md)
+- [Template Reference](../reference/SERVICE-SCAFFOLDING-CHEATSHEET.md)
+- [Service Configuration](../configuration/README.md)
+- [Architecture Patterns](../architecture/ARCHITECTURE.md)

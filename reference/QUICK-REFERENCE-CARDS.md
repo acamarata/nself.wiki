@@ -492,8 +492,8 @@ Save as PDF for quick reference on mobile devices.
 
 - **Full Documentation:** [docs.nself.org](https://github.com/acamarata/nself/wiki)
 - **Command Reference:** [docs/commands/COMMAND-TREE-V1.md](../commands/COMMAND-TREE-V1.md)
-- **Examples:** [examples/](../../examples/)
-- **Tutorials:** [docs/tutorials/](../tutorials/)
+- **Examples:** [Examples](../examples/README.md)
+- **Tutorials:** [Tutorials](../tutorials/README.md)
 
 ---
 

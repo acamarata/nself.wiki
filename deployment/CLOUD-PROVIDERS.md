@@ -1242,7 +1242,7 @@ echo "  - Perfect for side projects, MVPs, learning"
 ## See Also
 
 - [Custom Services Production Deployment](CUSTOM-SERVICES-PRODUCTION.md)
-- [Complete Provider List](../providers/PROVIDERS-COMPLETE.md)
+- [Complete Provider List](../guides/PROVIDERS-COMPLETE.md)
 - [Kubernetes Management](../commands/K8S.md)
 - [Production Deployment](PRODUCTION-DEPLOYMENT.md)
 - [Provider Command Reference](../commands/PROVIDER.md)

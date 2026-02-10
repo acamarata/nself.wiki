@@ -725,7 +725,7 @@ Content-Type: application/json
 GET /auth/mfa/status?user_id=user-123
 ```
 
-See [MFA API Documentation](../reference/api/MFA-API.md) for complete API reference.
+See [API Reference](../reference/api/README.md) for complete API reference.
 
 ---
 
@@ -789,10 +789,10 @@ services:
 
 ## Related Documentation
 
-- [Authentication Guide](../guides/AUTHENTICATION.md)
-- [Security Best Practices](../guides/SECURITY.md)
-- [MFA API Reference](../reference/api/MFA-API.md)
-- [Compliance Documentation](../security/COMPLIANCE.md)
+- [Authentication Guide](../guides/SECURITY.md)
+- [Security Best Practices](../security/SECURITY-BEST-PRACTICES.md)
+- [API Reference](../reference/api/README.md)
+- [Compliance Documentation](../security/COMPLIANCE-GUIDE.md)
 
 ---
 

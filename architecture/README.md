@@ -11,7 +11,7 @@ A comprehensive proposal to reorganize nself's CLI from **77 top-level commands 
 **Start Here**: [Command Reorganization Index](./COMMAND-REORGANIZATION-INDEX.md)
 
 **Quick Links**:
-- [Executive Summary](../../COMMAND-REORGANIZATION-SUMMARY.md) (5-min read)
+- [Executive Summary](../qa/REORGANIZATION-SUMMARY.md) (5-min read)
 - [Visual Guide](./COMMAND-REORGANIZATION-VISUAL.md) (diagrams & examples)
 - [Complete Proposal](./COMMAND-REORGANIZATION-PROPOSAL.md) (full details)
 - [Implementation Checklist](./COMMAND-REORGANIZATION-CHECKLIST.md) (for developers)

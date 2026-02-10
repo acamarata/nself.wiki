@@ -635,10 +635,10 @@ Already implemented via `user_api` zone. Uses `Authorization` header instead of 
 
 ## Related Documentation
 
-- [Security Best Practices](./SECURITY.md)
-- [Production Checklist](../deployment/PRODUCTION-CHECKLIST.md)
-- [Nginx Configuration](../infrastructure/NGINX.md)
-- [Monitoring & Observability](../monitoring/README.md)
+- [Security Best Practices](SECURITY-BEST-PRACTICES.md)
+- [Production Checklist](../deployment/PRODUCTION-DEPLOYMENT.md)
+- [Nginx Configuration](../infrastructure/README.md)
+- [Monitoring & Observability](../services/MONITORING-BUNDLE.md)
 
 ## Support
 

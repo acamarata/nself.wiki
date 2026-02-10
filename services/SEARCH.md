@@ -21,7 +21,7 @@ nself provides a **provider-agnostic search interface**, allowing you to switch 
   - Built-in dashboard
 - **Resource Usage**: Medium (500MB-2GB RAM)
 - **Use Case**: E-commerce, documentation, general search
-- **Documentation**: [MEILISEARCH.md](MEILISEARCH.md)
+- **Documentation**: [Search Services](SEARCH)
 
 ### 2. Typesense
 **Best for**: Real-time search with instant results
@@ -706,7 +706,7 @@ query SearchProducts {
 
 ## Related Documentation
 
-- [COMMANDS.md](\1) - Search command reference
-- [CONFIGURATION.md](\1) - Configuration options
-- [API.md](\1) - API integration guide
-- [TROUBLESHOOTING.md](\1) - Common issues and solutions
+- [Search Command](../commands/SEARCH.md) - Search command reference
+- [Configuration](../configuration/ENVIRONMENT-VARIABLES.md) - Configuration options
+- [API Reference](../reference/api/README.md) - API integration guide
+- [Troubleshooting](../troubleshooting/README.md) - Common issues and solutions

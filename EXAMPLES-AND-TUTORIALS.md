@@ -16,7 +16,7 @@ Deploy a complete production app with SSL, monitoring, and backups in just 15 mi
 ---
 
 ### I Want to... Build a Simple Blog
-**→ Go to:** [Simple Blog Example](examples/01-simple-blog/)
+**→ Go to:** [Simple Blog Example](examples/projects/01-simple-blog/README.md)
 
 Perfect for beginners. Learn PostgreSQL, GraphQL, and authentication.
 
@@ -31,7 +31,7 @@ Complete guide with tenant isolation, billing, and team management.
 
 **Time:** 3-4 hours | **Difficulty:** Advanced
 
-**→ Or use:** [SaaS Starter Template](examples/02-saas-starter/)
+**→ Or use:** [SaaS Starter Template](examples/projects/02-saas-starter/README.md)
 
 Production-ready SaaS template with everything configured.
 
@@ -66,12 +66,12 @@ Printable cheat sheets for common commands, database operations, deployment, tro
 
 | Example | Location | Status | Difficulty | Time |
 |---------|----------|--------|------------|------|
-| **Simple Blog** | [01-simple-blog/](examples/01-simple-blog/) | ✅ Complete | Beginner | 30 min |
-| **SaaS Starter** | [02-saas-starter/](examples/02-saas-starter/) | ✅ Complete | Intermediate | 2-4 hours |
-| **E-commerce** | [03-ecommerce/](examples/03-ecommerce/) | 📋 Planned | Intermediate | 3-5 hours |
-| **Real-time Chat** | [04-realtime-chat/](examples/04-realtime-chat/) | 📋 Planned | Intermediate | 2-3 hours |
-| **API Backend** | [05-api-backend/](examples/05-api-backend/) | 📋 Planned | Advanced | 3-4 hours |
-| **ML Platform** | [06-ml-platform/](examples/06-ml-platform/) | 📋 Planned | Advanced | 4-6 hours |
+| **Simple Blog** | [01-simple-blog/](examples/projects/01-simple-blog/README.md) | ✅ Complete | Beginner | 30 min |
+| **SaaS Starter** | [02-saas-starter/](examples/projects/02-saas-starter/README.md) | ✅ Complete | Intermediate | 2-4 hours |
+| **E-commerce** | 03-ecommerce/ | 📋 Planned | Intermediate | 3-5 hours |
+| **Real-time Chat** | 04-realtime-chat/ | 📋 Planned | Intermediate | 2-3 hours |
+| **API Backend** | 05-api-backend/ | 📋 Planned | Advanced | 3-4 hours |
+| **ML Platform** | 06-ml-platform/ | 📋 Planned | Advanced | 4-6 hours |
 
 ---
 
@@ -89,7 +89,7 @@ Printable cheat sheets for common commands, database operations, deployment, tro
 
 | Document | File | Purpose |
 |----------|------|---------|
-| **Examples Roadmap** | [EXAMPLES-ROADMAP.md](examples/EXAMPLES-ROADMAP.md) | Development plan for all examples |
+| **Examples Roadmap** | [EXAMPLES-ROADMAP.md](examples/projects/EXAMPLES-ROADMAP.md) | Development plan for all examples |
 | **Video Scripts** | [VIDEO-SCRIPTS.md](tutorials/VIDEO-SCRIPTS.md) | Scripts for video tutorials |
 | **Tutorials Summary** | [TUTORIALS-SUMMARY.md](tutorials/TUTORIALS-SUMMARY.md) | Complete overview of all resources |
 | **Tutorial Index** | [INDEX.md](tutorials/INDEX.md) | Organized tutorial catalog |
@@ -103,7 +103,7 @@ Printable cheat sheets for common commands, database operations, deployment, tro
 **Goal:** Deploy your first application
 
 1. ✅ Read: [Zero to Production](tutorials/ZERO-TO-PRODUCTION-15MIN.md) (15 min)
-2. ✅ Follow: [Simple Blog Example](examples/01-simple-blog/) (30 min)
+2. ✅ Follow: [Simple Blog Example](examples/projects/01-simple-blog/README.md) (30 min)
 3. ✅ Try: [SaaS Quick Start](tutorials/QUICK-START-SAAS.md) (30 min)
 4. ✅ Reference: [Quick Reference Cards](reference/QUICK-REFERENCE-CARDS.md) (15 min)
 
@@ -116,7 +116,7 @@ Printable cheat sheets for common commands, database operations, deployment, tro
 **Goal:** Launch production SaaS
 
 1. ✅ Study: [Multi-Tenant SaaS Tutorial](tutorials/BUILD-MULTI-TENANT-SAAS.md) (4 hours)
-2. ✅ Build: [SaaS Starter Example](examples/02-saas-starter/) (2-4 hours)
+2. ✅ Build: [SaaS Starter Example](examples/projects/02-saas-starter/README.md) (2-4 hours)
 3. ✅ Add: [Stripe Integration](tutorials/STRIPE-INTEGRATION.md) (1 hour)
 4. ✅ Setup: [Custom Domains](tutorials/CUSTOM-DOMAINS.md) (1 hour)
 5. ✅ Deploy: Production deployment (2 hours)
@@ -155,27 +155,27 @@ Printable cheat sheets for common commands, database operations, deployment, tro
 
 ### Multi-Tenancy
 - [Multi-Tenant SaaS Tutorial](tutorials/BUILD-MULTI-TENANT-SAAS.md) - Complete guide
-- [SaaS Starter Example](examples/02-saas-starter/) - Working template
+- [SaaS Starter Example](examples/projects/02-saas-starter/README.md) - Working template
 - [SaaS Quick Start](tutorials/QUICK-START-SAAS.md) - Fast introduction
 
 ### Billing & Payments
 - [Stripe Integration Tutorial](tutorials/STRIPE-INTEGRATION.md) - Payment processing
-- [SaaS Starter Example](examples/02-saas-starter/) - Subscription management
+- [SaaS Starter Example](examples/projects/02-saas-starter/README.md) - Subscription management
 - ⏳ E-commerce Example (coming soon) - Order processing
 
 ### Authentication
-- [Simple Blog Example](examples/01-simple-blog/) - Basic auth
+- [Simple Blog Example](examples/projects/01-simple-blog/README.md) - Basic auth
 - [Multi-Tenant SaaS Tutorial](tutorials/BUILD-MULTI-TENANT-SAAS.md) - Advanced permissions
 - All examples include authentication
 
 ### Database Design
-- [Simple Blog Example](examples/01-simple-blog/) - Basic schema
+- [Simple Blog Example](examples/projects/01-simple-blog/README.md) - Basic schema
 - [Multi-Tenant SaaS Tutorial](tutorials/BUILD-MULTI-TENANT-SAAS.md) - RLS & isolation
 - [Database Workflow Guide](guides/DATABASE-WORKFLOW.md) - Best practices
 
 ### Real-time Features
 - ⏳ Real-time Chat Example (coming soon) - WebSockets
-- [SaaS Starter Example](examples/02-saas-starter/) - Subscriptions
+- [SaaS Starter Example](examples/projects/02-saas-starter/README.md) - Subscriptions
 
 ### File Storage
 - [File Uploads Tutorial](tutorials/file-uploads-quickstart.md) - MinIO integration
@@ -210,10 +210,10 @@ Printable cheat sheets for common commands, database operations, deployment, tro
 → [Zero to Production - Installation](tutorials/ZERO-TO-PRODUCTION-15MIN.md#step-1-install-nself-2-minutes)
 
 **Setup a database**
-→ [Simple Blog - Database Setup](examples/01-simple-blog/TUTORIAL.md#database-design)
+→ [Simple Blog - Database Setup](examples/projects/01-simple-blog/TUTORIAL.md#database-design)
 
 **Add authentication**
-→ [Simple Blog - Auth Setup](examples/01-simple-blog/TUTORIAL.md#authentication-setup)
+→ [Simple Blog - Auth Setup](examples/projects/01-simple-blog/TUTORIAL.md#authentication-setup)
 
 **Implement multi-tenancy**
 → [Multi-Tenant SaaS - Tenant Isolation](tutorials/BUILD-MULTI-TENANT-SAAS.md#tenant-isolation)
@@ -271,7 +271,7 @@ We welcome contributions!
 - Report issues
 - Share feedback
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
+See [CONTRIBUTING.md](contributing/CONTRIBUTING.md) for details.
 
 ---
 

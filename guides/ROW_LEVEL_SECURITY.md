@@ -674,8 +674,8 @@ AND (tablename LIKE 'billing_%' OR tablename LIKE 'whitelabel_%');
 ## Further Reading
 
 - [PostgreSQL Row Security Policies](https://www.postgresql.org/docs/current/ddl-rowsecurity.html)
-- [nself Security Architecture](./SECURITY_ARCHITECTURE.md)
-- [Multi-Tenant Design Patterns](./MULTI_TENANT_PATTERNS.md)
+- [nself Security Architecture](../security/SECURITY-SYSTEM.md)
+- [Multi-Tenant Design Patterns](../architecture/MULTI-TENANCY.md)
 
 ## Support
 

@@ -289,10 +289,10 @@ A complete nself deployment includes 30+ integrated services:
 
 ## Related Documentation
 
-- [nself Directory Structure](\1) - nself tool structure
-- [Environment Configuration](\1) - Detailed env variable reference
-- [Service Templates](\1) - Available service templates
-- [Docker Compose](\1) - Container orchestration details
-- [SSL Configuration](\1) - Certificate management
-- [Backup & Recovery](\1) - Data protection strategies
-- [Custom Services](\1) - Building custom microservices
+- [nself Directory Structure](DIRECTORY_STRUCTURE.md) - nself tool structure
+- [Environment Configuration](../configuration/ENVIRONMENT-VARIABLES.md) - Detailed env variable reference
+- [Service Templates](../reference/SERVICE_TEMPLATES.md) - Available service templates
+- [Docker Compose](BUILD_ARCHITECTURE.md) - Container orchestration details
+- [SSL Configuration](../configuration/SSL.md) - Certificate management
+- [Backup & Recovery](../guides/BACKUP_GUIDE.md) - Data protection strategies
+- [Custom Services](../services/SERVICES_CUSTOM.md) - Building custom microservices

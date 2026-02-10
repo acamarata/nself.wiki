@@ -133,13 +133,12 @@ Each tutorial follows this structure:
 - **[Multi-App Setup](../guides/MULTI_APP_SETUP.md)** - Multiple applications
 
 ### Examples
-- **[Examples Index](../../examples/README.md)** - Complete working examples
-- **[Simple Blog](../../examples/01-simple-blog/)** - Beginner example
-- **[SaaS Starter](../../examples/02-saas-starter/)** - Multi-tenant SaaS
-- **[E-commerce](../../examples/03-ecommerce/)** - Online store
-- **[Real-time Chat](../../examples/04-realtime-chat/)** - WebSocket app
-- **[API Backend](../../examples/05-api-backend/)** - REST + GraphQL
-- **[ML Platform](../../examples/06-ml-platform/)** - Machine learning
+- **[Examples Index](../examples/README.md)** - Complete working examples
+- **[Simple Blog](../examples/projects/01-simple-blog/README.md)** - Beginner example
+- **[SaaS Starter](../examples/projects/02-saas-starter/README.md)** - Multi-tenant SaaS
+- **[Real-time Chat](../examples/REALTIME-CHAT-SERVICE.md)** - WebSocket app
+- **[Features Overview](../examples/FEATURES-OVERVIEW.md)** - Feature walkthrough
+- **[Examples Roadmap](../examples/projects/EXAMPLES-ROADMAP.md)** - Planned examples
 
 ### Commands
 - **[Command Reference](../commands/COMMANDS.md)** - All commands

@@ -526,6 +526,6 @@ NSELF_DEVICE_MAX_TRUSTED=20
 **Version:** v0.6.0+
 **Category:** Authentication & Security
 **Related Documentation:**
-- [Device Management Guide](../guides/DEVICE-MANAGEMENT.md)
-- [Trusted Device Setup](../guides/TRUSTED-DEVICES.md)
-- [Security Best Practices](../security/BEST-PRACTICES.md)
+- [Authentication Guide](../guides/SECURITY.md)
+- [Trusted Device Setup](AUTH.md)
+- [Security Best Practices](../security/SECURITY-BEST-PRACTICES.md)

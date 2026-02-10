@@ -5,8 +5,8 @@ This directory contains comprehensive troubleshooting documentation for nself.
 ## Quick Links
 
 - **[Error Messages Guide](ERROR-MESSAGES.md)** - Detailed explanations of all error messages and how to fix them
-- **[Common Issues](../FAQ.md)** - Frequently asked questions and quick fixes
-- **[Configuration Guide](../configuration/)** - Environment variable reference and configuration best practices
+- **[Common Issues](../getting-started/FAQ.md)** - Frequently asked questions and quick fixes
+- **[Configuration Guide](../configuration/README.md)** - Environment variable reference and configuration best practices
 
 ## Quick Diagnostics
 
@@ -248,9 +248,9 @@ Benefits:
 ### Documentation
 
 - **Main docs:** [docs/README.md](../README.md)
-- **Configuration:** [docs/configuration/](../configuration/)
-- **Deployment:** [docs/deployment/](../deployment/)
-- **Development:** [docs/development/](../development/)
+- **Configuration:** [Configuration](../configuration/README.md)
+- **Deployment:** [Deployment](../deployment/README.md)
+- **Development:** [Development](../development/INDEX.md)
 
 ### Command Help
 

@@ -804,10 +804,10 @@ For systems generating **>10,000 events/second**:
 
 ## Related Documentation
 
-- [Billing Core System](./BILLING-CORE.md)
-- [Quota Management](./QUOTA-MANAGEMENT.md)
-- [Stripe Integration](./STRIPE-INTEGRATION.md)
-- [Database Schema](../../database/migrations/015_create_billing_system.sql)
+- [Billing & Usage](./BILLING-AND-USAGE.md)
+- [Quota Management](./QUOTAS.md)
+- [Stripe Integration](./STRIPE_IMPLEMENTATION.md)
+- Database Schema
 
 ---
 

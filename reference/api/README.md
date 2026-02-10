@@ -78,7 +78,7 @@ const headers = {
 }
 ```
 
-**[Full GraphQL API Documentation](API.md)**
+**[Full GraphQL API Documentation](../../architecture/API.md)**
 
 ---
 
@@ -154,7 +154,7 @@ GET /signin/provider/github
 # Other providers configured via environment
 ```
 
-**[Full Authentication API Documentation](AUTH-API.md)**
+**[Full Authentication API Documentation](../../commands/AUTH.md)**
 
 ---
 
@@ -294,7 +294,7 @@ const result = await pool.query('SELECT * FROM users');
 
 **Important:** Use service names (e.g., `postgres`, `redis`) not `localhost` for Docker networking.
 
-**[Service Communication Guide](../guides/SERVICE-TO-SERVICE-COMMUNICATION.md)**
+**[Service Communication Guide](../../guides/SERVICE-TO-SERVICE-COMMUNICATION.md)**
 
 ---
 
@@ -332,7 +332,7 @@ const wsLink = new WebSocketLink({
 });
 ```
 
-**[Real-Time Features Guide](../guides/REALTIME-FEATURES.md)**
+**[Real-Time Features Guide](../../guides/REALTIME-FEATURES.md)**
 
 ---
 
@@ -492,7 +492,7 @@ nself bench api --endpoint /v1/graphql --duration 60s
 nself bench load --rps 100 --duration 5m
 ```
 
-**[Benchmarking Guide](../commands/BENCH.md)**
+**[Benchmarking Guide](../../commands/BENCH.md)**
 
 ---
 
@@ -531,12 +531,12 @@ const swaggerSpec = swaggerJsdoc(options);
 
 ## Related Documentation
 
-- **[Architecture Overview](../architecture/ARCHITECTURE.md)** - System design
-- **[Database Workflow](../guides/DATABASE-WORKFLOW.md)** - Schema to API
-- **[Service Communication](../guides/SERVICE-TO-SERVICE-COMMUNICATION.md)** - Internal APIs
-- **[Real-Time Features](../guides/REALTIME-FEATURES.md)** - Subscriptions
-- **[Custom Services](../services/SERVICES_CUSTOM.md)** - Building APIs
+- **[Architecture Overview](../../architecture/ARCHITECTURE.md)** - System design
+- **[Database Workflow](../../guides/DATABASE-WORKFLOW.md)** - Schema to API
+- **[Service Communication](../../guides/SERVICE-TO-SERVICE-COMMUNICATION.md)** - Internal APIs
+- **[Real-Time Features](../../guides/REALTIME-FEATURES.md)** - Subscriptions
+- **[Custom Services](../../services/SERVICES_CUSTOM.md)** - Building APIs
 
 ---
 
-**[Back to Documentation Home](../README.md)**
+**[Back to Documentation Home](../../README.md)**

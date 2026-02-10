@@ -581,7 +581,7 @@ nself db restore .nself/test/snapshots/baseline.sql
 ## Related Commands
 
 - **[db](DB.md)** - Database management
-- **[test](TEST.md)** - Testing utilities
+- **[testing](../testing/README.md)** - Testing utilities
 - **[build](BUILD.md)** - Build configuration
 
 ---
@@ -589,6 +589,5 @@ nself db restore .nself/test/snapshots/baseline.sql
 **Version:** v0.7.0+
 **Category:** Developer Tools
 **Related Documentation:**
-- [Developer Tools Guide](../guides/DEVELOPER-TOOLS.md)
-- [Testing Guide](../guides/TESTING.md)
-- [SDK Usage Guide](../guides/SDK-USAGE.md)
+- [Developer Tools Guide](../contributing/DEVELOPMENT.md)
+- [Testing Guide](../testing/README.md)

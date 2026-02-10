@@ -23,8 +23,8 @@ nself provides comprehensive security features out of the box, including SSL/TLS
 
 | Document | Description |
 |----------|-------------|
-| **[SSL Setup](SSL-SETUP.md)** | SSL/TLS certificate configuration |
-| **[Secrets Management](SECRETS-MANAGEMENT.md)** | Managing sensitive credentials |
+| **[SSL Setup](../configuration/SSL.md)** | SSL/TLS certificate configuration |
+| **[Secrets Management](../configuration/SECRETS-MANAGEMENT.md)** | Managing sensitive credentials |
 
 ---
 
@@ -52,7 +52,7 @@ SSL_MODE=letsencrypt
 SSL_EMAIL=admin@example.com
 ```
 
-**[View SSL Setup Guide](SSL-SETUP.md)**
+**[View SSL Setup Guide](../configuration/SSL.md)**
 
 ---
 
@@ -71,7 +71,7 @@ Environment-specific secret handling:
 - SSH-only access
 - Automatic secret generation
 
-**[View Secrets Management Guide](SECRETS-MANAGEMENT.md)**
+**[View Secrets Management Guide](../configuration/SECRETS-MANAGEMENT.md)**
 
 ---
 

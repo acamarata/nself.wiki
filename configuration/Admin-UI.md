@@ -508,10 +508,10 @@ services:
 ## 📚 Additional Resources
 
 - [Video Tutorial](https://youtube.com/nself-admin-tutorial)
-- [API Documentation](API#admin-ui)
-- [Security Guide](Security#admin-ui)
+- [API Documentation](../architecture/API.md#admin-ui)
+- [Security Guide](../guides/SECURITY.md)
 - [Custom Widgets Guide](https://github.com/acamarata/nself-admin-widgets)
 
 ---
 
-**Need help?** Check [FAQ](FAQ#admin-ui) or [create an issue](https://github.com/acamarata/nself/issues)
+**Need help?** Check [FAQ](../getting-started/FAQ.md) or [create an issue](https://github.com/acamarata/nself/issues)

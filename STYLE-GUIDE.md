@@ -209,11 +209,12 @@ MONITORING_ENABLED=true
 
 **Use**: Descriptive paths with angle brackets
 
-```markdown
+````markdown
 Edit `.env` and set:
 ```bash
 CUSTOM_SERVICE_1=api:express-js:8001
 ```
+````
 
 ### Generic Examples
 
@@ -614,7 +615,7 @@ For simpler docs, use a header:
 
 ### Good Documentation Example
 
-```markdown
+````markdown
 # Database Migrations
 
 Manage your database schema changes with versioned migrations.
@@ -651,7 +652,7 @@ nself/migrations/
 
 - [Seeding Data](DB.md#seeding)
 - [Backup & Restore](../guides/BACKUP_GUIDE.md)
-```
+````
 
 ---
 

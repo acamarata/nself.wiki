@@ -742,10 +742,10 @@ bash scripts/branch-coverage-analysis.sh
 
 ## Resources
 
-- [Testing Guide](./TESTING.md)
-- [Test Framework](./TEST-FRAMEWORK.md)
-- [CI/CD Guide](./CI-CD.md)
-- [Platform Compatibility](../CROSS-PLATFORM-COMPATIBILITY.md)
+- [Testing Guide](./README.md)
+- [Test Framework](./RESILIENT-TEST-FRAMEWORK.md)
+- CI/CD Guide
+- [Platform Compatibility](../contributing/CROSS-PLATFORM-COMPATIBILITY.md)
 
 ---
 

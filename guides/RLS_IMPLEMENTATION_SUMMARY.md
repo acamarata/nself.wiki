@@ -381,7 +381,7 @@ The RLS implementation provides:
 
 - [PostgreSQL RLS Documentation](https://www.postgresql.org/docs/current/ddl-rowsecurity.html)
 - [ROW_LEVEL_SECURITY.md](./ROW_LEVEL_SECURITY.md) - User guide
-- [SECURITY_ARCHITECTURE.md](./SECURITY_ARCHITECTURE.md) - Overall security design
+- [Security Architecture](../security/SECURITY-SYSTEM.md) - Overall security design
 - Migration 019: `src/database/migrations/019_add_billing_rls.sql`
 - Migration 020: `src/database/migrations/020_add_whitelabel_rls.sql`
 - Test Suite: `src/database/migrations/tests/test_rls_policies.sql`

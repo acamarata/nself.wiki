@@ -416,13 +416,13 @@ When linking between docs, use relative paths:
 
 ```markdown
 # From getting-started/ to guides/
-[Database Workflow](../guides/DATABASE-WORKFLOW.md)
+[Database Workflow](guides/DATABASE-WORKFLOW.md)
 
 # From commands/ to configuration/
-[Environment Variables](../configuration/ENVIRONMENT-VARIABLES.md)
+[Environment Variables](configuration/ENVIRONMENT-VARIABLES.md)
 
 # From guides/ to reference/api/
-[OAuth API](../reference/api/OAUTH-API.md)
+[OAuth API](reference/api/OAUTH-API.md)
 ```
 
 ---

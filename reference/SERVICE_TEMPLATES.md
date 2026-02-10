@@ -343,10 +343,10 @@ nself status
 
 ## Related Documentation
 
-- **[Configuration Reference](\1)** - Detailed service configuration
-- **[Examples](\1)** - Real-world usage examples
-- **[Architecture](\1)** - How services fit into nself
-- **[Template Validation](\1)** - Quality assurance report
+- **[Configuration Reference](../configuration/CUSTOM-SERVICES-ENV-VARS.md)** - Detailed service configuration
+- **[Examples](../examples/README.md)** - Real-world usage examples
+- **[Architecture](../architecture/ARCHITECTURE.md)** - How services fit into nself
+- **[Template Validation](../qa/QA-SUMMARY.md)** - Quality assurance report
 
 ---
 

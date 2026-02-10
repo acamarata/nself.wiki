@@ -10,11 +10,11 @@
 
 | Task | Go to |
 |------|-------|
-| Install nself | [Installation Guide](../guides/Installation.md) |
-| Get running in 5 minutes | [Quick Start](../guides/Quick-Start.md) |
+| Install nself | [Installation Guide](../getting-started/Installation.md) |
+| Get running in 5 minutes | [Quick Start](../getting-started/Quick-Start.md) |
 | See a full demo | [Demo Setup](../services/DEMO_SETUP.md) |
 | Understand what nself is | [Architecture Overview](../architecture/ARCHITECTURE.md) |
-| Read FAQs | [FAQ](../guides/FAQ.md) |
+| Read FAQs | [FAQ](../getting-started/FAQ.md) |
 
 ---
 
@@ -38,7 +38,7 @@
 |------|-------|
 | Deploy to a server | [Deployment Guide](../deployment/README.md) |
 | Set up environments | [Environment Management](../guides/ENVIRONMENTS.md) |
-| Configure SSL | [SSL Setup](../security/SSL-SETUP.md) |
+| Configure SSL | [SSL Setup](../configuration/SSL.md) |
 | Manage secrets | [Secrets Management](../configuration/SECRETS-MANAGEMENT.md) |
 | Zero-downtime deployment | [SSH Deployment](../guides/Deployment.md) |
 | Deploy to Kubernetes | [K8s Commands](../commands/K8S.md) |
@@ -80,7 +80,7 @@
 |------|-------|
 | Multi-tenancy | [Organization Management](../guides/ORGANIZATION-MANAGEMENT.md) |
 | Billing & subscriptions | [Billing & Usage](../guides/BILLING-AND-USAGE.md) |
-| White-label branding | [Examples](../src/examples/README.md#whitelabel-config-example) |
+| White-label branding | [Examples](../examples/README.md) |
 | Usage tracking | [Billing & Usage](../guides/BILLING-AND-USAGE.md) |
 | Build a SaaS in 15 min | [SaaS Tutorial](../tutorials/QUICK-START-SAAS.md) |
 
@@ -115,12 +115,12 @@
 
 | Task | Go to |
 |------|-------|
-| See code examples | [Examples](../src/examples/README.md) |
+| See code examples | [Examples](../examples/README.md) |
 | Follow step-by-step tutorials | [Tutorials](../tutorials/README.md) |
 | Build a SaaS | [SaaS Tutorial](../tutorials/QUICK-START-SAAS.md) |
 | Build a marketplace | [Marketplace Tutorial](../tutorials/QUICK-START-MARKETPLACE.md) |
 | Set up agency platform | [Agency Tutorial](../tutorials/QUICK-START-AGENCY.md) |
-| Database examples | [Database Examples](../src/examples/DATABASE-EXAMPLES.md) |
+| Database examples | [Feature Examples](../examples/FEATURES-OVERVIEW.md) |
 
 ---
 
@@ -145,7 +145,7 @@
 | Project structure | [Project Structure](../architecture/PROJECT_STRUCTURE.md) |
 | Build system | [Build Architecture](../architecture/BUILD_ARCHITECTURE.md) |
 | Available services | [Services Overview](../services/SERVICES.md) |
-| Service templates | [Service Templates](../services/SERVICE_TEMPLATES.md) |
+| Service templates | [Service Templates](../reference/SERVICE_TEMPLATES.md) |
 | API reference | [API Reference](../reference/api/README.md) |
 
 ---
@@ -156,7 +156,7 @@
 |------|-------|
 | Contribute to nself | [Contributing Guide](../contributing/CONTRIBUTING.md) |
 | Development setup | [Development](../contributing/README.md) |
-| Create service templates | [Service Templates](../services/SERVICE_TEMPLATES.md) |
+| Create service templates | [Service Templates](../reference/SERVICE_TEMPLATES.md) |
 | Create plugins | [Plugin Development](../plugins/development.md) |
 | Write documentation | [Contributing](../contributing/README.md) |
 
@@ -168,7 +168,7 @@
 |------|-------|
 | Security best practices | [Security Guide](../guides/SECURITY.md) |
 | Security audit | [Security Audit](../security/SECURITY-AUDIT.md) |
-| SSL/TLS setup | [SSL Setup](../security/SSL-SETUP.md) |
+| SSL/TLS setup | [SSL Setup](../configuration/SSL.md) |
 | Manage secrets | [Secrets Management](../configuration/SECRETS-MANAGEMENT.md) |
 
 ---
@@ -176,16 +176,16 @@
 ## By User Type
 
 ### New Users
-1. [Installation Guide](../guides/Installation.md)
-2. [Quick Start](../guides/Quick-Start.md)
+1. [Installation Guide](../getting-started/Installation.md)
+2. [Quick Start](../getting-started/Quick-Start.md)
 3. [Database Workflow](../guides/DATABASE-WORKFLOW.md)
-4. [FAQ](../guides/FAQ.md)
+4. [FAQ](../getting-started/FAQ.md)
 
 ### Developers
 1. [Database Workflow](../guides/DATABASE-WORKFLOW.md)
 2. [API Reference](../reference/api/README.md)
 3. [Custom Services](../configuration/CUSTOM-SERVICES-ENV-VARS.md)
-4. [Examples](../src/examples/README.md)
+4. [Examples](../examples/README.md)
 
 ### DevOps Engineers
 1. [Deployment Guide](../deployment/README.md)
@@ -204,7 +204,7 @@
 ## By Use Case
 
 ### Building a Web App
-- [Quick Start](../guides/Quick-Start.md)
+- [Quick Start](../getting-started/Quick-Start.md)
 - [Database Workflow](../guides/DATABASE-WORKFLOW.md)
 - [API Reference](../reference/api/README.md)
 - [Deployment Guide](../deployment/README.md)
@@ -222,7 +222,7 @@
 
 ### Building an API
 - [Custom Services](../services/SERVICES_CUSTOM.md)
-- [Service Templates](../services/SERVICE_TEMPLATES.md)
+- [Service Templates](../reference/SERVICE_TEMPLATES.md)
 - [API Reference](../reference/api/README.md)
 - [Deployment](../deployment/README.md)
 
@@ -238,7 +238,7 @@ nself build
 nself start
 nself db schema apply schema.dbml
 ```
-**[Quick Start Guide](../guides/Quick-Start.md)**
+**[Quick Start Guide](../getting-started/Quick-Start.md)**
 
 ---
 
@@ -282,7 +282,7 @@ nself plugin stripe sync
 ## Can't Find What You Need?
 
 1. **Search the docs** - Use your browser's search (Cmd/Ctrl + F)
-2. **Check the FAQ** - [FAQ](../guides/FAQ.md)
+2. **Check the FAQ** - [FAQ](../getting-started/FAQ.md)
 3. **View all commands** - [Commands Overview](../commands/COMMANDS.md)
 4. **Ask the community** - [GitHub Discussions](https://github.com/acamarata/nself/discussions)
 5. **Report an issue** - [GitHub Issues](https://github.com/acamarata/nself/issues)

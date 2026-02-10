@@ -28,7 +28,7 @@ This section contains documentation for nself contributors and maintainers, cove
 | **[Test Reliability Guide](TEST-RELIABILITY-GUIDE.md)** | Writing reliable tests |
 | **[Test Reliability Cheatsheet](TEST-RELIABILITY-CHEATSHEET.md)** | Quick reference |
 | **[Test Reliability Implementation](TEST-RELIABILITY-IMPLEMENTATION.md)** | Implementation guide |
-| **[Test Reliability Quickstart](TEST-RELIABILITY-Quick-Start.md)** | Get started quickly |
+| **[Test Reliability Quickstart](TEST-RELIABILITY-QUICKSTART.md)** | Get started quickly |
 
 ### Quality Assurance
 

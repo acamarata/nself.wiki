@@ -190,7 +190,7 @@ See `CONTRIBUTING.md` in the root directory for guidelines.
 ## Support
 
 - **Documentation:** [docs.nself.org](https://github.com/acamarata/nself/wiki)
-- **Tutorials:** [docs/tutorials/](../docs/tutorials/)
+- **Tutorials:** [Tutorials](../../tutorials/README.md)
 - **Issues:** [GitHub Issues](https://github.com/acamarata/nself/issues)
 - **Discussions:** [GitHub Discussions](https://github.com/acamarata/nself/discussions)
 

@@ -883,11 +883,11 @@ For production deployments:
 
 ## Additional Resources
 
-- [Logging API Reference](../reference/api/logging.md)
-- [Audit Logging API Reference](../reference/api/audit-logging.md)
-- [Error Codes Reference](../reference/api/error-codes.md)
-- [Security Best Practices](../security/BEST-PRACTICES.md)
-- [Compliance Guide](../compliance/OVERVIEW.md)
+- [Logging API Reference](../reference/api/README.md)
+- [Audit Logging API Reference](../reference/api/README.md)
+- [Error Codes Reference](../reference/api/README.md)
+- [Security Best Practices](../security/SECURITY-BEST-PRACTICES.md)
+- [Compliance Guide](../security/COMPLIANCE-GUIDE.md)
 
 ---
 

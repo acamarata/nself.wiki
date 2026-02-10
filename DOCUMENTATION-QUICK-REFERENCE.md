@@ -97,7 +97,7 @@ const user: User = { ... };
 
 ```markdown
 ✅ [Quick Start](getting-started/Quick-Start.md)
-✅ [Commands](../commands/README.md)
+✅ [Commands](commands/README.md)
 
 ❌ [Quick Start](/docs/getting-started/Quick-Start.md)
 ❌ [Quick Start](https://github.com/.../docs/...)

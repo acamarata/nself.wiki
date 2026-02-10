@@ -899,7 +899,7 @@ Follow `DEPLOYMENT.md` to deploy your blog to a production server.
 
 ## Resources
 
-- **nself Documentation:** [../../docs/](../../docs/)
+- **nself Documentation:** [nself Documentation](../../../README.MD)
 - **Hasura Docs:** https://hasura.io/docs/
 - **nHost Docs:** https://docs.nhost.io/
 - **React Docs:** https://react.dev/

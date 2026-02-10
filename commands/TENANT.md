@@ -511,8 +511,8 @@ nself tenant billing payment list --tenant <tenant-id>
 
 - **[Billing Commands](BILLING.md)** - Complete billing reference
 - **[White-Label & Customization](WHITELABEL.md)** - Branding and customization
-- **[Architecture](../ARCHITECTURE.md)** - System design
-- **[Environment Configuration](../ENV.md)** - Configuration reference
+- **[Architecture](../architecture/ARCHITECTURE.md)** - System design
+- **[Environment Configuration](../configuration/ENVIRONMENT-VARIABLES.md)** - Configuration reference
 
 ---
 

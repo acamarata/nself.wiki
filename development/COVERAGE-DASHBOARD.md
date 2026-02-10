@@ -184,10 +184,10 @@ Progress toward 100% coverage:
 
 ### View Reports
 
-- [HTML Report](../../coverage/reports/html/index.html) - Interactive coverage browser
-- [Text Report](../../coverage/reports/coverage.txt) - Terminal-friendly summary
-- [JSON Report](../../coverage/reports/coverage.json) - Machine-readable data
-- [Coverage Badge](../../coverage/reports/badge.svg) - Status badge
+- HTML Report - Interactive coverage browser (generated at runtime)
+- Text Report - Terminal-friendly summary (generated at runtime)
+- JSON Report - Machine-readable data (generated at runtime)
+- Coverage Badge (generated at runtime) - Status badge
 
 ### Run Coverage
 

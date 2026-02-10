@@ -664,10 +664,10 @@ nself service email test --to user@example.com
 
 ## Resources
 
-- **Tutorial:** [TUTORIAL.md](./TUTORIAL.md)
-- **Multi-Tenancy Guide:** [docs/MULTI-TENANCY.md](./docs/MULTI-TENANCY.md)
-- **Billing Guide:** [docs/BILLING.md](./docs/BILLING.md)
-- **API Reference:** [docs/API.md](./docs/API.md)
+- **Tutorial:** TUTORIAL.md
+- **Multi-Tenancy Guide:** [docs/MULTI-TENANCY.md](../../../architecture/MULTI-TENANCY.md)
+- **Billing Guide:** [docs/BILLING.md](../../../guides/BILLING-AND-USAGE.md)
+- **API Reference:** [docs/API.md](../../../architecture/API.md)
 
 ---
 
@@ -680,7 +680,7 @@ nself service email test --to user@example.com
 
 ## License
 
-MIT License - See [LICENSE](../../LICENSE)
+MIT License - See LICENSE
 
 ---
 

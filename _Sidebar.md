@@ -2,6 +2,8 @@
 
 ### [Home](Home)
 ### [Documentation](README)
+### [Commands](COMMANDS)
+### [Root Structure Policy](ROOT-STRUCTURE-POLICY)
 
 ---
 
@@ -17,8 +19,11 @@
 
 ## Commands (v1.0)
 
+- [Commands Index](commands/INDEX)
+- [Command by Use Case](commands/COMMAND-USE-CASES)
 - [Commands Overview](commands/README)
 - [Command Tree](commands/COMMAND-TREE-V1)
+- [SPORT Command Matrix](commands/SPORT-COMMAND-MATRIX)
 - [Quick Reference](reference/COMMAND-REFERENCE)
 
 ### Core (5)
@@ -73,6 +78,8 @@
 - [Configuration Guide](configuration/README)
 - [Environment Variables](configuration/ENVIRONMENT-VARIABLES)
 - [Custom Services (CS_N)](configuration/CUSTOM-SERVICES-ENV-VARS)
+- [Secrets Management](configuration/SECRETS-MANAGEMENT)
+- [SSL Configuration](configuration/SSL)
 - [Start Options](configuration/START-COMMAND-OPTIONS)
 - [Admin UI](configuration/Admin-UI)
 
@@ -81,8 +88,16 @@
 ## Services
 
 - [Services Overview](services/SERVICES)
+- [Service Comparison](services/SERVICE-COMPARISON)
 - [Required (4)](services/SERVICES_REQUIRED)
 - [Optional (7)](services/SERVICES_OPTIONAL)
+  - [Redis](services/REDIS) - Cache & sessions
+  - [MinIO](services/MINIO) - Object storage
+  - [Search](services/SEARCH) - Full-text search
+  - [Mail](services/MAIL) - Email service
+  - [Functions](services/FUNCTIONS) - Serverless runtime
+  - [MLflow](services/MLFLOW) - ML tracking
+  - [Admin UI](services/NSELF_ADMIN) - Web management
 - [Monitoring (10)](services/MONITORING-BUNDLE)
 - [Custom Services](services/SERVICES_CUSTOM)
 - [Templates](reference/SERVICE_TEMPLATES)
@@ -123,6 +138,8 @@
 - [B2B Quick Start](tutorials/QUICK-START-B2B)
 - [Marketplace](tutorials/QUICK-START-MARKETPLACE)
 - [Agency Platform](tutorials/QUICK-START-AGENCY)
+- [Build Multi-Tenant SaaS](tutorials/BUILD-MULTI-TENANT-SAAS)
+- [Zero to Production](tutorials/ZERO-TO-PRODUCTION-15MIN)
 - [Stripe Integration](tutorials/STRIPE-INTEGRATION)
 - [Custom Domains](tutorials/CUSTOM-DOMAINS)
 - [File Uploads](tutorials/file-uploads-quickstart)
@@ -189,12 +206,15 @@
 - [SQL Safety](security/SQL-SAFETY)
 - [Rate Limiting](security/RATE-LIMITING)
 - [Compliance](security/COMPLIANCE-GUIDE)
+  - [GDPR](security/GDPR-COMPLIANCE)
+  - [HIPAA](security/HIPAA-COMPLIANCE)
+  - [SOC2](security/SOC2-COMPLIANCE)
 
 ---
 
 ## Performance
 
-- [Optimization Guide](performance/PERFORMANCE-OPTIMIZATION-V0.9.8)
+- [Optimization Guide](performance/PERFORMANCE-OPTIMIZATION-V0.9.8.md)
 - [Benchmarks](development/PERFORMANCE-BENCHMARKS)
 
 ---
@@ -219,7 +239,7 @@
 
 ## Migrations
 
-- [Migration Guides](migrations/README)
+- [Migration Guides](migrations/INDEX)
 - [From Firebase](migrations/FROM-FIREBASE)
 - [From Supabase](migrations/FROM-SUPABASE)
 - [From Nhost](migrations/FROM-NHOST)
@@ -237,9 +257,9 @@
 
 - [Release Index](releases/INDEX)
 - [Roadmap](releases/ROADMAP)
-- [v0.9.8](releases/v0.9.8) - Current
-- [v0.9.0](releases/v0.9.0) - Multi-Tenant
-- [v0.4.8](releases/v0.4.8) - Plugins
+- [v0.9.8](releases/v0.9.8.md) - Current
+- [v0.9.0](releases/v0.9.0.md) - Multi-Tenant
+- [v0.4.8](releases/v0.4.8.md) - Plugins
 - [Changelog](releases/CHANGELOG)
 
 ---

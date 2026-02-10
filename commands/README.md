@@ -6,8 +6,10 @@ Complete reference for all nself CLI commands.
 
 ## Documentation
 
-- **[Complete Commands Reference](COMMANDS.md)** - Comprehensive guide to all 80+ commands
-- **[Quick Reference](../quick-reference/COMMAND-REFERENCE.md)** - Printable cheat sheet
+- **[Complete Commands Reference](COMMANDS.md)** - Comprehensive guide to all 31 top-level commands and their subcommands
+- **[SPORT Command Matrix](SPORT-COMMAND-MATRIX.md)** - Full runtime command + wrapper coverage
+- **[Quick Reference](../reference/COMMAND-REFERENCE.md)** - Printable cheat sheet
+- **[Top-Level Commands Landing](../COMMANDS.md)** - SPORT landing page from wiki root
 
 ---
 
@@ -387,8 +389,10 @@ nself doctor --fix
 - [bench](BENCH.md) - Benchmarking
 - [billing](BILLING.md) - Billing management
 - [build](BUILD.md) - Build configs
+- [checklist](checklist.md) - Production readiness checks
 - [ci](CI.md) - CI/CD generation
 - [clean](CLEAN.md) - Clean resources
+- [cloud](cloud.md) - Cloud wrapper (deprecated)
 - [completion](COMPLETION.md) - Shell completion
 - [config](CONFIG.md) - Configuration
 - [db](DB.md) - Database management
@@ -419,6 +423,7 @@ nself doctor --fix
 
 ### O-Z
 - [oauth](OAUTH.md) - OAuth providers
+- [org](org.md) - Organization wrapper (deprecated)
 - [perf](PERF.md) - Performance profiling
 - [plugin](PLUGIN.md) - Plugin system
 - [prod](PROD.md) - Production deploy
@@ -426,12 +431,16 @@ nself doctor --fix
 - [providers](PROVIDERS.md) - Provider config
 - [provision](PROVISION.md) - Provision server
 - [realtime](REALTIME.md) - Real-time features
+- [rate-limit](rate-limit.md) - Rate-limit wrapper (deprecated)
+- [redis](redis.md) - Redis wrapper (deprecated)
 - [reset](RESET.md) - Reset project
 - [restart](RESTART.md) - Restart services
 - [restore](RESTORE.md) - Restore database
 - [rollback](ROLLBACK.md) - Rollback deploy
+- [roles](roles.md) - Roles wrapper (deprecated)
 - [scale](SCALE.md) - Service scaling
 - [search](SEARCH.md) - Search service
+- [secrets](secrets.md) - Secrets wrapper (deprecated)
 - [security](security.md) - Security scanning
 - [server](server.md) - Server management
 - [servers](SERVERS.md) - Server list
@@ -449,7 +458,9 @@ nself doctor --fix
 - [upgrade](upgrade.md) - Zero-downtime upgrades
 - [urls](URLS.md) - Service URLs
 - [validate](validate.md) - Validate config
+- [vault](vault.md) - Vault wrapper (deprecated)
 - [version](VERSION.md) - Version info
+- [webhooks](webhooks.md) - Webhooks wrapper (deprecated)
 - [whitelabel](WHITELABEL.md) - White-label (legacy)
 
 ---

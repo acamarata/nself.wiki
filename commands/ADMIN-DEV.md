@@ -281,4 +281,4 @@ nself restart
 
 **Version:** v0.4.7+
 **Category:** Development Tools
-**Related Documentation:** [Admin UI Guide](../guides/ADMIN-UI.md)
+**Related Documentation:** [Admin UI Guide](../configuration/Admin-UI.md)

@@ -8,9 +8,9 @@ For complete contributing guidelines, please visit our [Contributing Documentati
 
 **Essential Reading:**
 - **[Contributing Guide](contributing/)** - Complete guidelines and workflow
-- **[Development Setup](contributing/DEVELOPMENT.md)** - Environment setup and coding standards
-- **[Cross-Platform Compatibility](contributing/CROSS-PLATFORM-COMPATIBILITY.md)** - **CRITICAL** - Bash 3.2+, POSIX compliance rules
-- **[Code of Conduct](contributing/CODE-OF-CONDUCT.md)** - Community standards
+- **[Development Setup](DEVELOPMENT.md)** - Environment setup and coding standards
+- **[Cross-Platform Compatibility](CROSS-PLATFORM-COMPATIBILITY.md)** - **CRITICAL** - Bash 3.2+, POSIX compliance rules
+- **[Code of Conduct](CODE_OF_CONDUCT.md)** - Community standards
 
 ---
 
@@ -125,7 +125,7 @@ tr '[:upper:]' '[:lower:]'              # Instead of ${var,,}
 safe_stat_perms() { ... }               # Platform-safe wrappers
 ```
 
-**Read [CROSS-PLATFORM-COMPATIBILITY.md](contributing/CROSS-PLATFORM-COMPATIBILITY.md) for complete rules.**
+**Read [CROSS-PLATFORM-COMPATIBILITY.md](CROSS-PLATFORM-COMPATIBILITY.md) for complete rules.**
 
 ---
 
@@ -215,9 +215,9 @@ nself stop --volumes
 ### Resources
 
 - **[Full Contributing Guide](contributing/)** - Complete documentation
-- **[FAQ](guides/FAQ.md)** - Common questions
-- **[Troubleshooting](guides/TROUBLESHOOTING.md)** - Common issues
-- **[Architecture Docs](architecture/)** - System design
+- **[FAQ](../getting-started/FAQ.md)** - Common questions
+- **[Troubleshooting](../guides/TROUBLESHOOTING.md)** - Common issues
+- **[Architecture Docs](../architecture/README.md)** - System design
 
 ### Communication
 
@@ -228,7 +228,7 @@ nself stop --volumes
 
 ## Code of Conduct
 
-We are committed to providing a welcoming and inclusive environment. Please read our [Code of Conduct](contributing/CODE-OF-CONDUCT.md).
+We are committed to providing a welcoming and inclusive environment. Please read our [Code of Conduct](CODE_OF_CONDUCT.md).
 
 Key principles:
 - Be respectful and professional

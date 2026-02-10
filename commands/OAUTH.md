@@ -458,7 +458,7 @@ nself oauth test google
 
 - [OAuth Setup Guide](../guides/OAUTH-SETUP.md)
 - [OAuth API Reference](../reference/api/OAUTH-API.md)
-- [Frontend Integration](../guides/OAUTH-FRONTEND-INTEGRATION.md)
+- [Frontend Integration](../guides/OAUTH-COMPLETE-FLOWS.md)
 - [nself build](./build.md)
 - [nself start](./start.md)
 

@@ -24,11 +24,11 @@ nself provides comprehensive production deployment capabilities for all services
 
 | Resource | Description | Format |
 |----------|-------------|--------|
-| **[Examples Directory](src/examples/)** | Production-ready configurations | Complete workflows |
-| [GitHub Actions](src/examples/github-actions-complete.yml) | Full CI/CD pipeline for GitHub | YAML workflow |
-| [GitLab CI](src/examples/gitlab-ci-complete.yml) | Complete GitLab CI/CD pipeline | YAML config |
-| [Kubernetes Manifests](src/examples/kubernetes-manifests.yml) | Production K8s manifests | K8s YAML |
-| [Blue-Green Deployment](src/examples/blue-green-deployment.md) | Zero-downtime deployment pattern | Guide + scripts |
+| **[Examples Directory](examples/README.md)** | Production-ready configurations | Complete workflows |
+| [GitHub Actions](examples/github-actions-complete.yml) | Full CI/CD pipeline for GitHub | YAML workflow |
+| [GitLab CI](examples/gitlab-ci-complete.yml) | Complete GitLab CI/CD pipeline | YAML config |
+| [Kubernetes Manifests](examples/kubernetes-manifests.yml) | Production K8s manifests | K8s YAML |
+| [Blue-Green Deployment](examples/blue-green-deployment.md) | Zero-downtime deployment pattern | Guide + scripts |
 
 ---
 
@@ -81,7 +81,7 @@ nself infra k8s deploy --env production
 # - Rolling updates
 ```
 
-**Read**: [Kubernetes Manifests Example](src/examples/kubernetes-manifests.yml)
+**Read**: [Kubernetes Manifests Example](examples/kubernetes-manifests.yml)
 
 ---
 
@@ -134,7 +134,7 @@ git push origin main
 # - Rollback on failure
 ```
 
-**Read**: [CI/CD Examples](src/examples/README.md)
+**Read**: [CI/CD Examples](examples/README.md)
 
 ---
 
@@ -470,7 +470,7 @@ nself deploy logs --env prod
 
 ### 2. Intermediate (CI/CD & Automation)
 
-1. Read: [CI/CD Examples](src/examples/README.md)
+1. Read: [CI/CD Examples](examples/README.md)
 2. Setup: GitHub Actions or GitLab CI
 3. Configure: Staging + Production environments
 4. Implement: Automated testing and deployment
@@ -479,7 +479,7 @@ nself deploy logs --env prod
 ### 3. Advanced (Multi-Cloud & K8s)
 
 1. Read: [Cloud Providers Guide](CLOUD-PROVIDERS.md)
-2. Read: [Kubernetes Manifests](src/examples/kubernetes-manifests.yml)
+2. Read: [Kubernetes Manifests](examples/kubernetes-manifests.yml)
 3. Deploy: Multi-region setup
 4. Implement: Blue-green or canary deployments
 5. Optimize: Cost and performance tuning
@@ -491,7 +491,7 @@ nself deploy logs --env prod
 ### Documentation
 
 - [Custom Services Overview](../services/SERVICES_CUSTOM.md)
-- [Service Templates](../services/SERVICE_TEMPLATES.md)
+- [Service Templates](../services/SERVICE-TEMPLATES.md)
 - [Environment Management](../commands/CONFIG.md)
 - [Kubernetes Commands](../commands/INFRA.md)
 

@@ -528,8 +528,8 @@ MONITORING_ENABLED=true
 
 ## Related Documentation
 
-- [CONFIG.md](\1) - Configuration guide
-- [SEARCH.md](\1) - Search services configuration
-- [BACKUP_GUIDE.md](\1) - Backup configuration
-- [TROUBLESHOOTING.md](\1) - Common issues
-- [ARCHITECTURE.md](\1) - System architecture
+- [Configuration Overview](README.md) - Configuration guide
+- [Search Services](../services/SEARCH.md) - Search services configuration
+- [Backup Guide](../guides/BACKUP_GUIDE.md) - Backup configuration
+- [Troubleshooting](../guides/TROUBLESHOOTING.md) - Common issues
+- [Architecture](../architecture/ARCHITECTURE.md) - System architecture

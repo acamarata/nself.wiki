@@ -914,9 +914,9 @@ nself realtime presence track <user> <channel> online
 - **Monitor Performance**: Set up alerts for connection limits
 
 For more information:
-- [Database Subscriptions Guide](./database-subscriptions.md)
-- [Client SDK Documentation](./client-sdks.md)
-- [Real-time Performance Guide](./realtime-performance.md)
+- [Database Subscriptions Guide](../guides/REALTIME-FEATURES.md)
+- [Client SDK Documentation](../architecture/API.md)
+- [Real-time Performance Guide](realtime-examples.md)
 
 ---
 

@@ -281,5 +281,5 @@ go mod download
 ## See Also
 
 - [Complete Guide](../guides/SERVICE-CODE-GENERATION.md)
-- [Template Reference](../reference/SERVICE-TEMPLATES.md)
-- [Examples](../src/examples/REALTIME-CHAT-SERVICE.md)
+- [Template Reference](SERVICE_TEMPLATES.md)
+- [Examples](../examples/REALTIME-CHAT-SERVICE.md)

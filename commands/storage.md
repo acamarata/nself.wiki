@@ -519,8 +519,8 @@ chmod +x /usr/local/bin/mc
 - [File Upload Pipeline Guide](../guides/file-upload-pipeline.md)
 - [File Upload Security](../security/file-upload-security.md)
 - [Quick Start Tutorial](../tutorials/file-uploads-quickstart.md)
-- [MinIO Service](../services/minio.md)
-- [GraphQL API](../reference/api/graphql-schema.md)
+- [MinIO Service](../services/MINIO.md)
+- [GraphQL API](../architecture/API.md)
 
 ## Related Commands
 

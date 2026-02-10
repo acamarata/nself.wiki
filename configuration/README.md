@@ -362,7 +362,7 @@ CS_N_PROD_DOMAIN=<domain>           # Prod domain override
 ### Services
 - [Services Overview](../services/SERVICES.md)
 - [Custom Services](../services/SERVICES_CUSTOM.md)
-- [Service Templates](../services/SERVICE_TEMPLATES.md)
+- [Service Templates](../services/SERVICE-TEMPLATES.md)
 
 ---
 

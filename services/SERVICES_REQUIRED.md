@@ -219,5 +219,5 @@ All required services include health checks:
 
 - [Services Overview](SERVICES)
 - [Optional Services](SERVICES_OPTIONAL)
-- [Environment Configuration](ENVIRONMENT-VARIABLES)
-- [Architecture Overview](ARCHITECTURE)
+- [Environment Configuration](../configuration/ENVIRONMENT-VARIABLES)
+- [Architecture Overview](../architecture/ARCHITECTURE)

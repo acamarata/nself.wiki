@@ -1199,7 +1199,7 @@ fi
 ## Related Documentation
 
 - [Production Deployment Guide](./PRODUCTION-DEPLOYMENT.md)
-- [Environment Management](../configuration/ENVIRONMENT-MANAGEMENT.md)
-- [Security Best Practices](../security/BEST-PRACTICES.md)
+- [Environment Management](../configuration/ENVIRONMENT-VARIABLES.md)
+- [Security Best Practices](../security/SECURITY-BEST-PRACTICES.md)
 - [Destroy Command](../commands/DESTROY.md) - Safe infrastructure teardown
-- [Troubleshooting Guide](../troubleshooting/COMMON-ISSUES.md)
+- [Troubleshooting Guide](../troubleshooting/README.md)

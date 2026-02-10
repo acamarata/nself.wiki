@@ -498,9 +498,9 @@ nself db reset
 
 ## Related Documentation
 
-- [Services Overview](SERVICES)
-- [Custom Services](SERVICES_CUSTOM)
-- [Monitoring Bundle](MONITORING_BUNDLE)
-- [nself Admin](NSELF_ADMIN)
-- [Environment Variables](ENVIRONMENT-VARIABLES)
-- [Troubleshooting](TROUBLESHOOTING)
+- [Services Overview](SERVICES.md)
+- [Custom Services](SERVICES_CUSTOM.md)
+- [Monitoring Bundle](MONITORING-BUNDLE.md)
+- [nself Admin](NSELF_ADMIN.md)
+- [Environment Variables](../configuration/ENVIRONMENT-VARIABLES.md)
+- [Troubleshooting](../guides/TROUBLESHOOTING.md)

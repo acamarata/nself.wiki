@@ -784,7 +784,7 @@ See [SECURITY.md](../guides/SECURITY.md) for security policy and reporting vulne
 
 ## License
 
-See [LICENSE](LICENSE) for license information.
+See [LICENSE](../LICENSE.md) for license information.
 
 ---
 

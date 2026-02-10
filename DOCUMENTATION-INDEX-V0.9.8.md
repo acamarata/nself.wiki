@@ -24,9 +24,9 @@ Last Updated: January 31, 2026
 **For first-time users:**
 - [Quickstart Guide](getting-started/Quick-Start.md) - Get running in 5 minutes
 - [Installation](getting-started/INSTALLATION.md) - Install nself on any platform
-- [First Project](getting-started/FIRST-PROJECT.md) - Build your first app
-- [Concepts](getting-started/CONCEPTS.md) - Core concepts explained
-- [Demo Project](getting-started/DEMO.md) - Explore all features
+- First Project - Build your first app
+- Concepts - Core concepts explained
+- Demo Project - Explore all features
 - [FAQ](getting-started/FAQ.md) - Common questions answered
 
 **Completion: 100%**
@@ -236,10 +236,10 @@ Last Updated: January 31, 2026
 **Configuration management:**
 - [Environment Variables](configuration/ENVIRONMENT-VARIABLES.md)
 - [Start Command Options](configuration/START-COMMAND-OPTIONS.md)
-- [Build Configuration](configuration/BUILD-CONFIG.md)
+- [Build Configuration](configuration/README.md)
 - [SSL Configuration](configuration/SSL.md)
-- [Secrets Management](configuration/SECRETS.md)
-- [Cascading Overrides](configuration/CASCADING-OVERRIDES.md)
+- [Secrets Management](configuration/SECRETS-MANAGEMENT.md)
+- [Cascading Overrides](configuration/README.md)
 
 **Completion: 100%**
 
@@ -266,9 +266,9 @@ Last Updated: January 31, 2026
 ### 12. Reference (8 docs)
 
 **Quick reference materials:**
-- [Quick Reference](reference/QUICK-REFERENCE.md)
-- [Service Templates](reference/SERVICE-TEMPLATES.md)
-- [Environment Variables](reference/ENVIRONMENT-VARIABLES.md)
+- [Quick Reference](reference/QUICK-REFERENCE-CARDS.md)
+- [Service Templates](reference/SERVICE-SCAFFOLDING-CHEATSHEET.md)
+- [Environment Variables](configuration/ENVIRONMENT-VARIABLES.md)
 - [Service Scaffolding Cheatsheet](reference/SERVICE-SCAFFOLDING-CHEATSHEET.md)
 
 **Completion: 100%**
@@ -292,10 +292,10 @@ Last Updated: January 31, 2026
 ### 14. Tutorials (11 docs)
 
 **Step-by-step tutorials:**
-- [Building a SaaS](tutorials/BUILDING-A-SAAS.md)
-- [E-commerce Platform](tutorials/ECOMMERCE.md)
-- [Mobile Backend](tutorials/MOBILE-BACKEND.md)
-- [Realtime Chat](tutorials/REALTIME-CHAT.md)
+- [Building a SaaS](tutorials/BUILD-MULTI-TENANT-SAAS.md)
+- E-commerce Platform
+- Mobile Backend
+- Realtime Chat
 
 **Completion: 100%**
 
@@ -307,7 +307,7 @@ Last Updated: January 31, 2026
 - [Contributing Guide](contributing/README.md)
 - [Code of Conduct](contributing/CODE_OF_CONDUCT.md)
 - [Development Setup](contributing/DEVELOPMENT.md)
-- [Testing Guidelines](contributing/TESTING.md)
+- [Testing Guidelines](testing/README.md)
 
 **Completion: 100%**
 
@@ -473,8 +473,8 @@ Last Updated: January 31, 2026
 
 1. [Quickstart](getting-started/Quick-Start.md) - 5 minutes
 2. [Installation](getting-started/INSTALLATION.md) - 10 minutes
-3. [First Project](getting-started/FIRST-PROJECT.md) - 30 minutes
-4. [Concepts](getting-started/CONCEPTS.md) - 20 minutes
+3. First Project - 30 minutes
+4. Concepts - 20 minutes
 5. [CLI Reference](commands/CLI-REFERENCE-COMPLETE.md) - Reference
 
 **Total Time:** ~1 hour to productivity
@@ -486,7 +486,7 @@ Last Updated: January 31, 2026
 1. Beginner Path (above)
 2. [API Reference](api/API-REFERENCE-COMPLETE.md) - 1 hour
 3. [Database Workflow](guides/DATABASE-WORKFLOW.md) - 30 minutes
-4. [Authentication Guide](guides/AUTHENTICATION.md) - 30 minutes
+4. [Authentication Guide](commands/AUTH.md) - 30 minutes
 5. [Custom Services](guides/SERVICE-CODE-GENERATION.md) - 1 hour
 
 **Total Time:** ~4 hours to full development

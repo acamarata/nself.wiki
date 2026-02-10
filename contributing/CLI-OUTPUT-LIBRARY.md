@@ -826,5 +826,5 @@ Part of nself - MIT License
 
 ## See Also
 
-- [Platform Compatibility Guide](../CROSS-PLATFORM-COMPATIBILITY.md)
-- [Testing Guide](../testing/TESTING-GUIDE.md)
+- [Platform Compatibility Guide](CROSS-PLATFORM-COMPATIBILITY.md)
+- [Testing Guide](../testing/README.md)

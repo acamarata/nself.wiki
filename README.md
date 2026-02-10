@@ -5,7 +5,7 @@
 **The Complete Self-Hosted Backend Platform**
 
 [![Version](https://img.shields.io/badge/version-0.9.8-blue.svg)](releases/v0.9.8.md)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](../LICENSE)
+[![License](https://img.shields.io/badge/license-Personal%20Free%20%7C%20Commercial-green.svg)](LICENSE.md)
 [![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Linux%20%7C%20WSL-lightgrey.svg)]()
 
 *Deploy a complete backend in minutes, not days with ɳSelf.*
@@ -25,7 +25,7 @@
 | Get started in 5 minutes | [Quick Start Guide](getting-started/Quick-Start.md) |
 | Install nself | [Installation](getting-started/Installation.md) |
 | Understand core concepts | [Architecture](architecture/ARCHITECTURE.md) |
-| Look up a command | [Command Reference](commands/COMMANDS.md) |
+| Look up a command | [Commands Landing](COMMANDS.md) |
 | Configure my setup | [Configuration Guide](configuration/README.md) |
 | Deploy to production | [Deployment Guide](deployment/README.md) |
 | Fix a problem | [Troubleshooting](guides/TROUBLESHOOTING.md) |
@@ -135,7 +135,7 @@ nself db schema apply schema.dbml # Import → migrate → seed
 
 **Complete command documentation**
 
-- **[All Commands](commands/COMMANDS.md)** - Overview of 150+ commands
+- **[All Commands](COMMANDS.md)** - Top-level command landing and index
 - **[Core Commands](commands/README.md#core-commands)** - init, build, start, stop, status
 - **[Database Commands](commands/DB.md)** - migrate, seed, mock, backup, schema, types
 - **[Deployment Commands](commands/DEPLOY.md)** - SSH deployment, environments
@@ -185,7 +185,7 @@ nself db schema apply schema.dbml # Import → migrate → seed
 - **[Optional Services](services/SERVICES_OPTIONAL.md)** - 7 additional services
 - **[Monitoring Bundle](services/MONITORING-BUNDLE.md)** - 10-service observability stack
 - **[Custom Services](services/SERVICES_CUSTOM.md)** - Build from 40+ templates
-- **[Service Templates](services/SERVICE_TEMPLATES.md)** - Template reference
+- **[Service Templates](reference/SERVICE_TEMPLATES.md)** - Template reference
 
 ### Plugins (v0.4.8)
 
@@ -237,7 +237,7 @@ See [v0.9.8 Release Notes](releases/v0.9.8.md) for details.
 
 ### v0.9.7 - Command Consolidation (v1.0 Structure)
 
-**Major Update:** Commands consolidated from 79 → 31 top-level commands for better organization:
+**Major Update:** Commands consolidated from 79 legacy top-level commands into 31 top-level commands for better organization:
 
 - `nself billing` → `nself tenant billing`
 - `nself org` → `nself tenant org`
@@ -353,7 +353,7 @@ Build custom services in any language.
 **Go:** Gin, Fiber, Echo, gRPC
 **Others:** Rust, Java, PHP, Ruby, C#, Elixir
 
-**[View All Templates](services/SERVICE_TEMPLATES.md)**
+**[View All Templates](reference/SERVICE_TEMPLATES.md)**
 
 ---
 
@@ -409,7 +409,7 @@ nself deploy prod
 | v0.4.5 | Jan 21, 2026 | Provider Support |
 | v0.4.4 | Jan 20, 2026 | Database Tools |
 
-**[View Roadmap](releases/ROADMAP.md)** | **[View Changelog](releases/CHANGELOG.md)**
+**[View Roadmap](releases/ROADMAP.md)** | **[View Changelog](CHANGELOG.md)**
 
 ---
 
@@ -447,13 +447,17 @@ We welcome contributions! Whether it's bug reports, feature requests, documentat
 - **Issues**: [Report bugs](https://github.com/acamarata/nself/issues)
 - **Discussions**: [Ask questions](https://github.com/acamarata/nself/discussions)
 - **Plugin Registry**: [plugins.nself.org](https://plugins.nself.org)
+- **Commands**: [Top-level command index](COMMANDS.md)
 - **Roadmap**: [Future plans](releases/ROADMAP.md)
+- **Changelog**: [Release changes](CHANGELOG.md)
+- **License**: [Project license terms](LICENSE.md)
+- **Root Policy**: [Root structure rules](ROOT-STRUCTURE-POLICY.md)
 
 ---
 
 <div align="center">
 
-**Version 0.9.8** · **January 31, 2026** · **[Changelog](releases/CHANGELOG.md)**
+**Version 0.9.8** · **January 31, 2026** · **[Commands](COMMANDS.md)** · **[Changelog](CHANGELOG.md)** · **[License](LICENSE.md)**
 
 *ɳSelf - The complete self-hosted backend platform*
 

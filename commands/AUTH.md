@@ -621,8 +621,8 @@ nself auth status
 **Version:** v0.6.0+
 **Category:** Authentication & Security
 **Related Documentation:**
-- [Authentication Guide](../guides/AUTHENTICATION.md)
+- [Authentication Guide](../guides/SECURITY.md)
 - [OAuth Setup Guide](../guides/OAUTH-SETUP.md)
 - [OAuth Quick Start](../guides/OAUTH-QUICK-START.md)
 - [Security System](../security/SECURITY-SYSTEM.md)
-- [MFA Setup](../guides/MFA-SETUP.md)
+- [MFA Setup](MFA.md)

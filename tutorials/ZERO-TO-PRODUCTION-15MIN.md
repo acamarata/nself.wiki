@@ -594,7 +594,7 @@ nself deploy exec production "nself db slow-queries"
 ## Resources
 
 - **Full Documentation:** [docs.nself.org](https://github.com/acamarata/nself/wiki)
-- **Example Projects:** [examples/](../../examples/)
+- **Example Projects:** [examples/](../examples/README.md)
 - **Video Tutorials:** [YouTube Channel](https://youtube.com/@nself)
 - **Community:** [GitHub Discussions](https://github.com/acamarata/nself/discussions)
 

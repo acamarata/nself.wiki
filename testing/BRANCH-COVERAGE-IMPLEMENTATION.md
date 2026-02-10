@@ -574,9 +574,9 @@ cleanup_mocks
 ## Resources
 
 - [Branch Coverage Guide](./BRANCH-COVERAGE-GUIDE.md)
-- [Testing Guide](./TESTING.md)
-- [Test Framework](./TEST-FRAMEWORK.md)
-- [Platform Compatibility](../CROSS-PLATFORM-COMPATIBILITY.md)
+- [Testing Guide](./README.md)
+- [Test Framework](./RESILIENT-TEST-FRAMEWORK.md)
+- [Platform Compatibility](../contributing/CROSS-PLATFORM-COMPATIBILITY.md)
 
 ## Conclusion
 

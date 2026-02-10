@@ -662,5 +662,5 @@ You now have a production-ready real-time chat service with:
 ## See Also
 
 - [Socket.IO Documentation](https://socket.io/docs/)
-- [Service Templates Reference](../reference/SERVICE-TEMPLATES.md)
-- [Custom Services Guide](../guides/CUSTOM-SERVICES.md)
+- [Service Templates Reference](../reference/SERVICE-SCAFFOLDING-CHEATSHEET.md)
+- [Custom Services Guide](../services/SERVICES_CUSTOM.md)

@@ -1,19 +1,17 @@
 # Frequently Asked Questions (FAQ)
 
-**Version 0.4.8** | Comprehensive answers to common questions about ɳSelf
+**Version 0.9.8** | Comprehensive answers to common questions about ɳSelf
 
 ---
 
 ## Table of Contents
 
-- [General Questions](#general-questions)
-- [Getting Started](#getting-started)
-- [Multi-Tenancy](#multi-tenancy)
-- [Billing & Usage](#billing--usage)
-- [White-Label](#white-label)
-- [Security](#security)
-- [Performance & Scaling](#performance--scaling)
-- [Troubleshooting](#troubleshooting)
+- [General Questions](#general-questions) - What is nself, how it compares, system requirements
+- [Getting Started](#getting-started) - Installation, init, build, start, configuration
+- [Multi-Tenancy](#multi-tenancy) - Tenant management, isolation, domains, branding
+- [Billing & Usage](#billing--usage) - Stripe integration, subscriptions, invoicing
+
+**See also:** [Troubleshooting Guide](../guides/TROUBLESHOOTING.md) | [Security Guide](../guides/SECURITY.md) | [Performance Guide](../performance/PERFORMANCE-OPTIMIZATION-V0.9.8.md)
 
 ---
 
@@ -25,7 +23,7 @@
 
 You get a production-ready backend stack in minutes without vendor lock-in, subscription fees, or data ownership concerns. Everything runs on your servers, whether that's your laptop for development or cloud infrastructure for production.
 
-**[View Architecture Documentation](architecture/ARCHITECTURE.md)** | **[Quick Start Guide](guides/Quick-Start.md)**
+**[View Architecture Documentation](../architecture/ARCHITECTURE.md)** | **[Quick Start Guide](Quick-Start.md)**
 
 ---
 
@@ -45,7 +43,7 @@ The key difference is **complete ownership and control**:
 
 ɳSelf uses industry-standard open-source tools (PostgreSQL, Hasura, MinIO, etc.) orchestrated through Docker Compose. This means you can migrate away easily, customize anything, and scale on your terms.
 
-**[View Services Overview](services/SERVICES.md)** | **[Compare Commercial BaaS](guides/Quick-Start.md#what-you-get)**
+**[View Services Overview](../services/SERVICES.md)** | **[Compare Commercial BaaS](Quick-Start.md#what-you-get)**
 
 ---
 
@@ -60,9 +58,9 @@ Yes. ɳSelf has been production-ready since v0.4.0 and includes:
 - **Complete monitoring stack** (Prometheus, Grafana, Loki, Tempo, Alertmanager)
 - **Production deployment tools** including SSL/TLS, backups, and environment management
 
-Current version 0.4.8 has been thoroughly tested and is being used in production environments. The platform is stable and receives regular security updates.
+Current version 0.9.8 has been thoroughly tested and is being used in production environments. The platform is stable and receives regular security updates.
 
-**[View Security Audit](security/SECURITY-AUDIT.md)** | **[Deployment Guide](guides/Deployment.md)**
+**[View Security Audit](../security/SECURITY-AUDIT.md)** | **[Deployment Guide](../guides/Deployment.md)**
 
 ---
 
@@ -89,7 +87,7 @@ Current version 0.4.8 has been thoroughly tested and is being used in production
 
 The actual requirements depend on which services you enable. The required 4 services (PostgreSQL, Hasura, Auth, Nginx) run comfortably on the minimum specs.
 
-**[View Demo Setup](services/DEMO_SETUP.md)** | **[Resource Requirements](services/SERVICES.md#resource-requirements)**
+**[View Demo Setup](../services/DEMO_SETUP.md)** | **[Resource Requirements](../services/SERVICES.md#resource-requirements)**
 
 ---
 
@@ -136,7 +134,7 @@ nself itself is **free and open-source**. Your only costs are infrastructure:
 
 Compare to Supabase Pro ($25/month per project) or Firebase ($25-100/month), but with nself you own everything and can run unlimited projects on the same infrastructure.
 
-**[View Deployment Guide](guides/Deployment.md)** | **[Cloud Provider Comparison](providers/PROVIDERS-COMPLETE.md)**
+**[View Deployment Guide](../guides/Deployment.md)** | **[Cloud Provider Comparison](../guides/PROVIDERS-COMPLETE.md)**
 
 ---
 
@@ -168,7 +166,7 @@ Compare to Supabase Pro ($25/month per project) or Firebase ($25-100/month), but
 **Plugins (3+):** Third-party integrations
 - Stripe (billing), GitHub (DevOps), Shopify (e-commerce)
 
-**[View Services Documentation](services/SERVICES.md)** | **[Plugin System](plugins/index.md)**
+**[View Services Documentation](../services/SERVICES.md)** | **[Plugin System](../plugins/index.md)**
 
 ---
 
@@ -190,7 +188,7 @@ You can also:
 
 PostgreSQL is the only relational database directly supported. For other databases (MySQL, MongoDB, etc.), you can create custom services that connect to them and expose APIs.
 
-**[View Database Workflow](guides/DATABASE-WORKFLOW.md)** | **[Database Commands](commands/DB.md)**
+**[View Database Workflow](../guides/DATABASE-WORKFLOW.md)** | **[Database Commands](../commands/DB.md)**
 
 ---
 
@@ -221,7 +219,7 @@ Yes, both:
 - gRPC service templates available
 - Can be exposed via Nginx with grpc_pass
 
-**[View API Reference](architecture/API.md)** | **[Custom Services](services/SERVICES_CUSTOM.md)**
+**[View API Reference](../architecture/API.md)** | **[Custom Services](../services/SERVICES_CUSTOM.md)**
 
 ---
 
@@ -249,7 +247,7 @@ Firebase migration is more complex due to NoSQL → SQL transformation, but nsel
 
 **Migration tools coming in v0.5.0** will automate much of this process.
 
-**[View Database Tools](commands/DB.md)** | **[Contact for Migration Support](https://github.com/acamarata/nself/discussions)**
+**[View Database Tools](../commands/DB.md)** | **[Contact for Migration Support](https://github.com/acamarata/nself/discussions)**
 
 ---
 
@@ -282,7 +280,7 @@ nself is language-agnostic. The platform provides GraphQL/REST APIs that work wi
 
 Can't find your stack? Templates are just Dockerfiles with placeholders. Create your own or use any Docker image directly.
 
-**[View Service Templates](services/SERVICE_TEMPLATES.md)** | **[Custom Services Guide](services/SERVICES_CUSTOM.md)**
+**[View Service Templates](../services/SERVICE-TEMPLATES.md)** | **[Custom Services Guide](../services/SERVICES_CUSTOM.md)**
 
 ---
 
@@ -320,7 +318,7 @@ Your project configuration (`.env` files) and data are never modified during upd
 nself version --check
 ```
 
-**[View Changelog](releases/CHANGELOG.md)** | **[Release Notes](releases/INDEX.md)**
+**[View Changelog](../releases/CHANGELOG.md)** | **[Release Notes](../releases/INDEX.md)**
 
 ---
 
@@ -359,7 +357,7 @@ nself deploy backup
 
 Data never leaves your infrastructure unless you explicitly export or deploy it.
 
-**[View Backup Guide](guides/BACKUP_GUIDE.md)** | **[Architecture](architecture/ARCHITECTURE.md)**
+**[View Backup Guide](../guides/BACKUP_GUIDE.md)** | **[Architecture](../architecture/ARCHITECTURE.md)**
 
 ---
 
@@ -392,7 +390,7 @@ Projects share Docker images (efficient) but have separate:
 **Running simultaneously:**
 Both projects can run at the same time if they use different ports. Use `docker ps` to see all running containers.
 
-**[View Multi-App Setup](guides/MULTI_APP_SETUP.md)** | **[Port Configuration](guides/TROUBLESHOOTING.md#port-conflict-resolution)**
+**[View Multi-App Setup](../guides/MULTI_APP_SETUP.md)** | **[Port Configuration](../guides/TROUBLESHOOTING.md#port-conflict-resolution)**
 
 ---
 
@@ -426,16 +424,16 @@ nself deploy prod
 
 nself handles SSH, Docker setup, zero-downtime deployment, and health checks automatically.
 
-**[View Deployment Guide](guides/Deployment.md)** | **[Cloud Provider Comparison](providers/PROVIDERS-COMPLETE.md)** | **[Kubernetes Guide](commands/K8S.md)**
+**[View Deployment Guide](../guides/Deployment.md)** | **[Cloud Provider Comparison](../guides/PROVIDERS-COMPLETE.md)** | **[Kubernetes Guide](../commands/K8S.md)**
 
 ---
 
 ### How do I get help or report bugs?
 
 **Documentation:**
-- Browse comprehensive docs at [docs](Home.md)
-- Quick Start: [guides/Quick-Start.md](guides/Quick-Start.md)
-- Troubleshooting: [guides/TROUBLESHOOTING.md](guides/TROUBLESHOOTING.md)
+- Browse comprehensive docs at [docs](../Home.md)
+- Quick Start: [Quick Start Guide](Quick-Start.md)
+- Troubleshooting: [../guides/TROUBLESHOOTING.md](../guides/TROUBLESHOOTING.md)
 
 **Community Support:**
 - GitHub Discussions: [Ask questions](https://github.com/acamarata/nself/discussions)
@@ -500,7 +498,7 @@ nself start
 
 Installation takes under 1 minute. First startup takes 2-5 minutes to download Docker images.
 
-**[View Installation Guide](guides/Installation.md)** | **[Quick Start](guides/Quick-Start.md)**
+**[View Installation Guide](Installation.md)** | **[Quick Start](Quick-Start.md)**
 
 ---
 
@@ -532,7 +530,7 @@ nself db schema apply           # 1-2 minutes (migrate + mock data)
 
 Most time is spent downloading Docker images on first run. After that, starting a new project takes minutes.
 
-**[View Quick Start](guides/Quick-Start.md)** | **[Demo Setup](services/DEMO_SETUP.md)**
+**[View Quick Start](Quick-Start.md)** | **[Demo Setup](../services/DEMO_SETUP.md)**
 
 ---
 
@@ -570,7 +568,7 @@ You only need Docker Desktop installed. nself does the rest.
 - `docker logs <container>` - View specific logs
 - `docker system prune` - Clean up disk space
 
-**[View Quick Start](guides/Quick-Start.md)** | **[Troubleshooting](guides/TROUBLESHOOTING.md)**
+**[View Quick Start](Quick-Start.md)** | **[Troubleshooting](../guides/TROUBLESHOOTING.md)**
 
 ---
 
@@ -645,7 +643,7 @@ nself deploy prod
 
 nself handles platform-specific details automatically. You can even deploy to multiple providers for redundancy.
 
-**[View Provider Comparison](providers/PROVIDERS-COMPLETE.md)** | **[Deployment Guide](guides/Deployment.md)** | **[Kubernetes Guide](commands/K8S.md)**
+**[View Provider Comparison](../guides/PROVIDERS-COMPLETE.md)** | **[Deployment Guide](../guides/Deployment.md)** | **[Kubernetes Guide](../commands/K8S.md)**
 
 ---
 
@@ -696,7 +694,7 @@ HASURA_SUBDOMAIN=graphql  # graphql.myapp.com
 AUTH_SUBDOMAIN=accounts   # accounts.myapp.com
 ```
 
-**[View Domain Selection Guide](guides/domain-selection-guide.md)** | **[SSL Setup](guides/Deployment.md)**
+**[View Domain Selection Guide](../guides/domain-selection-guide.md)** | **[SSL Setup](../guides/Deployment.md)**
 
 ---
 
@@ -739,7 +737,7 @@ rm -rf nself-demo  # Clean up
 
 No commitment required. Demo runs entirely on your machine.
 
-**[View Demo Setup Guide](services/DEMO_SETUP.md)** | **[Quick Start](guides/Quick-Start.md)**
+**[View Demo Setup Guide](../services/DEMO_SETUP.md)** | **[Quick Start](Quick-Start.md)**
 
 ---
 
@@ -787,7 +785,7 @@ grep _ENABLED .env    # Shows configuration
 
 **Required services** (PostgreSQL, Hasura, Auth, Nginx) cannot be disabled.
 
-**[View Services Documentation](services/SERVICES.md)** | **[Environment Variables](configuration/ENVIRONMENT-VARIABLES.md)**
+**[View Services Documentation](../services/SERVICES.md)** | **[Environment Variables](../configuration/ENVIRONMENT-VARIABLES.md)**
 
 ---
 
@@ -840,7 +838,7 @@ myapp/
 **After first run:**
 Subsequent starts take 10-30 seconds since images are cached.
 
-**[View Quick Start](guides/Quick-Start.md)** | **[Architecture](architecture/ARCHITECTURE.md)**
+**[View Quick Start](Quick-Start.md)** | **[Architecture](../architecture/ARCHITECTURE.md)**
 
 ---
 
@@ -892,7 +890,7 @@ nself build   # Picks up new variables
 nself restart # Applies to running containers
 ```
 
-**[View Environment Variables Guide](configuration/ENVIRONMENT-VARIABLES.md)** | **[Custom Services](services/SERVICES_CUSTOM.md)**
+**[View Environment Variables Guide](../configuration/ENVIRONMENT-VARIABLES.md)** | **[Custom Services](../services/SERVICES_CUSTOM.md)**
 
 ---
 
@@ -944,7 +942,7 @@ nself build
 **Migration from Supabase/Nhost:**
 These platforms use PostgreSQL, so dumps are directly compatible.
 
-**[View Database Workflow](guides/DATABASE-WORKFLOW.md)** | **[Database Commands](commands/DB.md)**
+**[View Database Workflow](../guides/DATABASE-WORKFLOW.md)** | **[Database Commands](../commands/DB.md)**
 
 ---
 
@@ -1001,7 +999,7 @@ aws s3 cp nself/backups/ s3://my-backups/ --recursive
 nself deploy backup prod --s3 s3://my-backups/
 ```
 
-**[View Backup Guide](guides/BACKUP_GUIDE.md)** | **[Deployment](guides/Deployment.md)**
+**[View Backup Guide](../guides/BACKUP_GUIDE.md)** | **[Deployment](../guides/Deployment.md)**
 
 ---
 
@@ -1045,7 +1043,7 @@ nself deploy backup prod --s3 s3://my-backups/
 
 Most developers are productive within hours, not days.
 
-**[View Quick Start](guides/Quick-Start.md)** | **[Database Workflow](guides/DATABASE-WORKFLOW.md)** | **[Deployment Guide](guides/Deployment.md)**
+**[View Quick Start](Quick-Start.md)** | **[Database Workflow](../guides/DATABASE-WORKFLOW.md)** | **[Deployment Guide](../guides/Deployment.md)**
 
 ---
 
@@ -1108,7 +1106,7 @@ More complex due to NoSQL → SQL transformation:
 **Migration assistance:**
 Automated migration tools coming in v0.5.0. Contact via GitHub Discussions for migration support.
 
-**[View Database Tools](commands/DB.md)** | **[Community Support](https://github.com/acamarata/nself/discussions)**
+**[View Database Tools](../commands/DB.md)** | **[Community Support](https://github.com/acamarata/nself/discussions)**
 
 ---
 
@@ -1166,7 +1164,7 @@ POSTGRES_EXTERNAL=true
 POSTGRES_HOST=existing-db.com
 ```
 
-**[View Multi-App Setup](guides/MULTI_APP_SETUP.md)** | **[Architecture](architecture/ARCHITECTURE.md)**
+**[View Multi-App Setup](../guides/MULTI_APP_SETUP.md)** | **[Architecture](../architecture/ARCHITECTURE.md)**
 
 ---
 
@@ -1228,7 +1226,7 @@ CREATE USER dev_readwrite PASSWORD 'xxx';
 GRANT SELECT, INSERT, UPDATE, DELETE ON ALL TABLES TO dev_readwrite;
 ```
 
-**[View Environment Management](commands/ENV.md)** | **[Multi-App Setup](guides/MULTI_APP_SETUP.md)**
+**[View Environment Management](../commands/ENV.md)** | **[Multi-App Setup](../guides/MULTI_APP_SETUP.md)**
 
 ---
 
@@ -1237,8 +1235,8 @@ GRANT SELECT, INSERT, UPDATE, DELETE ON ALL TABLES TO dev_readwrite;
 **Self-Service Resources:**
 
 1. **Documentation** (you're reading it!)
-   - [Quick Start Guide](guides/Quick-Start.md)
-   - [Troubleshooting](guides/TROUBLESHOOTING.md)
+   - [Quick Start Guide](Quick-Start.md)
+   - [Troubleshooting](../guides/TROUBLESHOOTING.md)
    - [Video tutorials](https://github.com/acamarata/nself#videos) (coming soon)
 
 2. **Automated Diagnostics:**
@@ -1277,7 +1275,7 @@ For enterprises needing:
 
 Contact via GitHub Discussions or email (coming soon).
 
-**[View Troubleshooting Guide](guides/TROUBLESHOOTING.md)** | **[Community](https://github.com/acamarata/nself/discussions)**
+**[View Troubleshooting Guide](../guides/TROUBLESHOOTING.md)** | **[Community](https://github.com/acamarata/nself/discussions)**
 
 ---
 
@@ -1327,7 +1325,7 @@ nself supports multi-tenancy through **Row Level Security (RLS)** in PostgreSQL:
 
 Hasura GraphQL automatically respects RLS policies. Each API request only sees data for that tenant.
 
-**[View Multi-Tenant Guide](#how-is-tenant-data-isolated)** | **[Database Security](guides/DATABASE-WORKFLOW.md)**
+**[View Multi-Tenant Guide](#how-is-tenant-data-isolated)** | **[Database Security](../guides/DATABASE-WORKFLOW.md)**
 
 ---
 
@@ -1390,7 +1388,7 @@ SELECT COUNT(*) FROM products; -- Returns only Tenant B data
 **Performance:**
 RLS policies use indexes on `tenant_id`, so queries remain fast even with millions of rows.
 
-**[View Database Workflow](guides/DATABASE-WORKFLOW.md)** | **[Security Best Practices](#security)**
+**[View Database Workflow](../guides/DATABASE-WORKFLOW.md)** | **[Security Best Practices](#security)**
 
 ---
 
@@ -1473,7 +1471,7 @@ companyB.your-app.com
 ```
 Simpler DNS (one wildcard record), but less white-label.
 
-**[View White-Label Guide](#white-label)** | **[Domain Selection](guides/domain-selection-guide.md)**
+**[View White-Label Guide](#white-label)** | **[Domain Selection](../guides/domain-selection-guide.md)**
 
 ---
 
@@ -1535,7 +1533,7 @@ nself perf              # Track performance
 nself db query "SELECT COUNT(DISTINCT tenant_id) FROM tenants"
 ```
 
-**[View Performance & Scaling](#performance--scaling)** | **[Monitoring](services/MONITORING-BUNDLE.md)**
+**[View Performance & Scaling](#performance--scaling)** | **[Monitoring](../services/MONITORING-BUNDLE.md)**
 
 ---
 
@@ -1640,7 +1638,7 @@ app.use(async (req, res, next) => {
 nself db migrate-to-multitenancy
 ```
 
-**[View Database Workflow](guides/DATABASE-WORKFLOW.md)** | **[Migration Commands](commands/MIGRATE.md)**
+**[View Database Workflow](../guides/DATABASE-WORKFLOW.md)** | **[Migration Commands](../commands/MIGRATE.md)**
 
 ---
 
@@ -1713,7 +1711,7 @@ Only use separate databases if you have:
 - Very large tenants needing dedicated resources
 - Requirement for independent backups
 
-**[View Multi-Tenancy Best Practices](#how-does-multi-tenancy-work)** | **[Database Architecture](architecture/ARCHITECTURE.md)**
+**[View Multi-Tenancy Best Practices](#how-does-multi-tenancy-work)** | **[Database Architecture](../architecture/ARCHITECTURE.md)**
 
 ---
 
@@ -1822,7 +1820,7 @@ if (!settings) {
 }
 ```
 
-**[View Plugin System](plugins/index.md)** | **[Configuration](configuration/ENVIRONMENT-VARIABLES.md)**
+**[View Plugin System](../plugins/index.md)** | **[Configuration](../configuration/ENVIRONMENT-VARIABLES.md)**
 
 ---
 
@@ -1938,7 +1936,7 @@ CREATE TABLE tenant_sso_config (
 -- Tenant C uses username/password
 ```
 
-**[View Authentication Guide](architecture/API.md)** | **[Multi-Tenancy](#multi-tenancy)**
+**[View Authentication Guide](../architecture/API.md)** | **[Multi-Tenancy](#multi-tenancy)**
 
 ---
 
@@ -2084,7 +2082,7 @@ if (currentUsers >= planLimit) {
 }
 ```
 
-**[View Authentication](architecture/API.md)** | **[Billing & Usage](#billing--usage)**
+**[View Authentication](../architecture/API.md)** | **[Billing & Usage](#billing--usage)**
 
 ---
 
@@ -2257,7 +2255,7 @@ query TenantBilling($tenantId: uuid!) {
 }
 ```
 
-**[View Stripe Plugin](plugins/stripe.md)** | **[Billing & Usage](#billing--usage)**
+**[View Stripe Plugin](../plugins/stripe.md)** | **[Billing & Usage](#billing--usage)**
 
 ---
 
@@ -2359,7 +2357,7 @@ nself db query "
 - Throughput: 10,000+ req/sec
 - Resource usage: Same as single-tenant
 
-**[View Performance Guide](#performance--scaling)** | **[Monitoring](services/MONITORING-BUNDLE.md)**
+**[View Performance Guide](#performance--scaling)** | **[Monitoring](../services/MONITORING-BUNDLE.md)**
 
 ---
 
@@ -2445,7 +2443,7 @@ const subscription = await stripe.subscriptions.create({
 // Data automatically synced to PostgreSQL via webhooks
 ```
 
-**[View Stripe Plugin Documentation](plugins/stripe.md)** | **[Plugin System](plugins/index.md)**
+**[View Stripe Plugin Documentation](../plugins/stripe.md)** | **[Plugin System](../plugins/index.md)**
 
 ---
 
@@ -2540,7 +2538,7 @@ Pre-built dashboards included:
 
 Access at `https://grafana.local.nself.org`
 
-**[View Monitoring Bundle](services/MONITORING-BUNDLE.md)** | **[Metrics Command](commands/METRICS.md)**
+**[View Monitoring Bundle](../services/MONITORING-BUNDLE.md)** | **[Metrics Command](../commands/METRICS.md)**
 
 ---
 
@@ -2762,7 +2760,7 @@ if (!await hasFeatureAccess(tenantId, 'ai_assistant')) {
 }
 ```
 
-**[View Monitoring](services/MONITORING-BUNDLE.md)** | **[Multi-Tenancy](#multi-tenancy)**
+**[View Monitoring](../services/MONITORING-BUNDLE.md)** | **[Multi-Tenancy](#multi-tenancy)**
 
 ---
 
@@ -2929,7 +2927,7 @@ INSERT INTO pricing_tiers (metric_name, min_quantity, max_quantity, price_per_un
 ('api_calls', 1000001, null, 0.01);       -- $0.01 per 1k for 1M+
 ```
 
-**[View Stripe Plugin](plugins/stripe.md)** | **[Multi-Tenancy](#multi-tenancy)**
+**[View Stripe Plugin](../plugins/stripe.md)** | **[Multi-Tenancy](#multi-tenancy)**
 
 ---
 
@@ -3111,9 +3109,15 @@ async function sendInvoiceEmail(invoiceId) {
 }
 ```
 
-**[View Stripe Plugin](plugins/stripe.md)** | **[Email Service](commands/EMAIL.md)**
+**[View Stripe Plugin](../plugins/stripe.md)** | **[Email Service](../commands/EMAIL.md)**
 
 ---
 
-(Continuing in next response due to length...)
+---
 
+For additional topics, see the dedicated guides:
+
+- **[Troubleshooting](../guides/TROUBLESHOOTING.md)** - Common issues and solutions
+- **[Security Guide](../guides/SECURITY.md)** - Security configuration and best practices
+- **[Performance Optimization](../performance/PERFORMANCE-OPTIMIZATION-V0.9.8.md)** - Scaling and performance tuning
+- **[White-Label System](../features/WHITELABEL-SYSTEM.md)** - Custom branding and theming

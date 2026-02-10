@@ -2267,10 +2267,10 @@ nself's multi-tenancy system provides:
 5. Deploy to production with monitoring
 
 For more information:
-- [Database Architecture](architecture/DATABASE.md)
-- [Security Best Practices](guides/SECURITY.md)
-- [Production Deployment](guides/PRODUCTION.md)
-- [API Documentation](architecture/API.md)
+- [Database Architecture](ARCHITECTURE.md)
+- [Security Best Practices](../guides/SECURITY.md)
+- [Production Deployment](../deployment/PRODUCTION-DEPLOYMENT.md)
+- [API Documentation](API.md)
 
 ---
 

@@ -489,9 +489,9 @@ All OAuth flows use state parameter for CSRF protection:
 
 ## See Also
 
-- [OAuth Setup Guide](../guides/OAUTH-SETUP.md)
-- [OAuth CLI Reference](../commands/oauth.md)
-- [Frontend Integration Guide](../guides/OAUTH-FRONTEND-INTEGRATION.md)
+- [OAuth Setup Guide](../../guides/OAUTH-SETUP.md)
+- [OAuth CLI Reference](../../commands/OAUTH.md)
+- [Frontend Integration Guide](../../guides/OAUTH-COMPLETE-FLOWS.md)
 
 ---
 

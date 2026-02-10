@@ -178,7 +178,7 @@ grep -r "\](/docs/" docs/ --include="*.md"
 [Quick Start](getting-started/Quick-Start.md)
 
 # From /docs/guides/DEPLOYMENT.md:
-[Quick Start](../getting-started/Quick-Start.md)
+[Quick Start](getting-started/Quick-Start.md)
 ```
 
 ---

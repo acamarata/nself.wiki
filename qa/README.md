@@ -15,7 +15,7 @@ This directory contains quality assurance documentation, test reports, and verif
 
 | Area | Status | Pass Rate | Details |
 |------|--------|-----------|---------|
-| Command Structure | ✅ Pass | 100% | All 79 commands verified |
+| Command Structure | ✅ Pass | 100% | All 31 top-level commands verified |
 | Command Routing | ✅ Pass | 100% | All routes functional |
 | Help System | ✅ Pass | 100% | Help/version working |
 | Error Handling | ✅ Pass | 100% | Proper error messages |
@@ -40,7 +40,7 @@ bash src/tests/unit/test-init.sh
 bash src/tests/unit/test-cli-output-quick.sh
 
 # Run all tests
-bash src/tests/run-all-tests.sh
+bash src/tests/run-tests.sh
 ```
 
 ---
@@ -177,7 +177,7 @@ For QA questions or to report test failures:
    ```
 
 4. Add to test runner:
-   - Update `run-all-tests.sh` if needed
+   - Update `run-all-tests.sh` if needed (invoked via `run-tests.sh`)
 
 ### Test Documentation
 

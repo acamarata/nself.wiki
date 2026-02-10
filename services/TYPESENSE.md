@@ -719,6 +719,6 @@ Choose Typesense if you need:
 
 ## Related Documentation
 
-- [SEARCH.md](services/SEARCH.md) - General search documentation
-- [MEILISEARCH.md](services/MEILISEARCH.md) - MeiliSearch alternative
-- [Hasura Integration](guides/HASURA-SEARCH.md) - GraphQL integration guide
+- [Search Services](SEARCH) - General search documentation
+- [Search Configuration](../configuration/ENVIRONMENT-VARIABLES) - Search environment variables
+- [Services Overview](SERVICES) - All available services

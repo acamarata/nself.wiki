@@ -613,10 +613,10 @@ Before deploying to production:
 
 ## Related Documentation
 
-- [Configuration Management](./CONFIGURATION.md)
-- [Environment Management](./ENVIRONMENTS.md)
-- [Deployment Guide](../deployment/DEPLOYMENT.md)
-- [Security Best Practices](../security/BEST-PRACTICES.md)
+- [Configuration Management](README.md)
+- [Environment Management](../guides/ENVIRONMENTS.md)
+- [Deployment Guide](../deployment/README.md)
+- [Security Best Practices](../security/SECURITY-BEST-PRACTICES.md)
 
 ---
 

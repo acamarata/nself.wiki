@@ -390,7 +390,7 @@ The command structure is production-ready with excellent test coverage.
 ### For v1.1 (Next Maintenance Release)
 1. Add subcommands to `secrets` command (add, remove, list, rotate)
 2. Enhance `env` deprecation warning with migration examples
-3. Add tab completion support for all 79 commands
+3. Add tab completion support for all 31 top-level commands and legacy stubs
 4. Document command aliases
 5. Add performance monitoring for slow commands
 
@@ -434,7 +434,7 @@ The command structure is production-ready with excellent test coverage.
 **Production Readiness:** **YES** ✅
 
 ### Strengths
-- ✅ Complete command coverage (79 commands)
+- ✅ Complete command coverage (31 top-level commands + legacy stubs)
 - ✅ Excellent routing and error handling (100%)
 - ✅ Strong backward compatibility (deprecated commands work)
 - ✅ Clear deprecation path (env → config env)
@@ -452,7 +452,7 @@ The command structure is production-ready with excellent test coverage.
 
 ### Conclusion
 
-The nself v1.0 command structure represents a significant improvement over previous versions. With 79 well-tested commands, excellent routing, comprehensive error handling, and strong backward compatibility, the system is ready for production use.
+The nself v1.0 command structure represents a significant improvement over previous versions. With 31 top-level commands (plus legacy redirect stubs), excellent routing, comprehensive error handling, and strong backward compatibility, the system is ready for production use.
 
 All critical functionality has been verified. The 5 warnings are non-critical and by design. Performance is excellent. The code is maintainable and well-documented.
 
@@ -472,7 +472,7 @@ All critical functionality has been verified. The 5 warnings are non-critical an
 - 137 tests passed (96%)
 - 0 tests failed
 - 5 warnings (non-critical, by design)
-- 79 commands verified
+- 31 top-level commands verified (79 command files including legacy stubs)
 - 0 critical issues
 
 **Recommendation:** **APPROVE FOR IMMEDIATE RELEASE**

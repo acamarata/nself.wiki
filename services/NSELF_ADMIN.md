@@ -419,6 +419,6 @@ nself build && nself restart
 
 - [Services Overview](SERVICES)
 - [Optional Services](SERVICES_OPTIONAL)
-- [Monitoring Bundle](MONITORING_BUNDLE)
-- [Environment Configuration](ENVIRONMENT-VARIABLES)
-- [Troubleshooting](TROUBLESHOOTING)
+- [Monitoring Bundle](MONITORING-BUNDLE)
+- [Environment Configuration](../configuration/ENVIRONMENT-VARIABLES)
+- [Troubleshooting](../guides/TROUBLESHOOTING)

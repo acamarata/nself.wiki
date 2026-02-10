@@ -291,8 +291,8 @@ Found an issue in a tutorial? Have a suggestion?
 ## Quick Links
 
 **New to nself?** Start here:
-1. [Installation Guide](../guides/Installation.md)
-2. [Quick Start Guide](../guides/Quick-Start.md)
+1. [Installation Guide](../getting-started/Installation.md)
+2. [Quick Start Guide](../getting-started/Quick-Start.md)
 3. [Choose a tutorial above](#quick-start-tutorials)
 
 **Already using nself?** Skip to:

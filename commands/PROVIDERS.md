@@ -1,6 +1,6 @@
 # nself providers - Cloud Providers (Legacy)
 
-**Version 0.4.8** | Manage cloud providers
+**Version 0.9.8** | Manage cloud providers
 
 ---
 
@@ -24,7 +24,7 @@ nself provider list
 
 ## Supported Providers
 
-See [Complete Provider List](../providers/PROVIDERS-COMPLETE.md) for all 26 supported cloud providers.
+See [Complete Provider List](../guides/PROVIDERS-COMPLETE.md) for all 26 supported cloud providers.
 
 ---
 
@@ -37,4 +37,4 @@ For new projects, use `nself provider` instead. The `providers` command is maint
 ## See Also
 
 - [provider command](PROVIDER.md) - Provider operations
-- [Provider List](../providers/PROVIDERS-COMPLETE.md) - All providers
+- [Provider List](../guides/PROVIDERS-COMPLETE.md) - All providers

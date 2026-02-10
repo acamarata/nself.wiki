@@ -401,5 +401,5 @@ nself audit query '{"event_type":"data.access"}' 10000 > audit_export.json
 **Category:** Security & Compliance
 **Related Documentation:**
 - [Security System](../security/SECURITY-SYSTEM.md)
-- [Compliance Guide](../guides/COMPLIANCE.md)
-- [Audit Trail Architecture](../architecture/AUDIT-TRAIL.md)
+- [Compliance Guide](../security/COMPLIANCE-GUIDE.md)
+- [Audit Trail Architecture](../architecture/ARCHITECTURE.md)

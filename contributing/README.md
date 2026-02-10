@@ -10,7 +10,7 @@ Thank you for your interest in contributing to nself! We welcome contributions f
 |----------|-------------|
 | **[Development Setup](DEVELOPMENT.md)** | Environment setup and coding standards |
 | **[Cross-Platform Compatibility](CROSS-PLATFORM-COMPATIBILITY.md)** | **CRITICAL** - Bash 3.2+, POSIX compliance rules |
-| **[Code of Conduct](CODE-OF-CONDUCT.md)** | Community standards |
+| **[Code of Conduct](CODE_OF_CONDUCT.md)** | Community standards |
 
 ---
 
@@ -293,7 +293,7 @@ We follow a code of conduct to ensure a welcoming community:
 - **Be patient** - Remember everyone is learning
 - **Be inclusive** - Welcome diverse perspectives
 
-**[Full Code of Conduct](CODE-OF-CONDUCT.md)**
+**[Full Code of Conduct](CODE_OF_CONDUCT.md)**
 
 ### Getting Help
 

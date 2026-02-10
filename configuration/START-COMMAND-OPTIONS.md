@@ -331,7 +331,7 @@ The new start command is fully backward compatible. Existing workflows continue 
 
 ## See Also
 
-- [Configuration Guide](./Configuration.md)
+- [Configuration Guide](README.md)
 - [Environment Variables Reference](./ENVIRONMENT-VARIABLES.md)
-- [Docker Compose Configuration](../architecture/Docker-Compose.md)
+- [Docker Compose Configuration](../architecture/BUILD_ARCHITECTURE.md)
 - [Troubleshooting Guide](../guides/Troubleshooting.md)

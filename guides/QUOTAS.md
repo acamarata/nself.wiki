@@ -578,11 +578,11 @@ check_storage_quota() {
 
 ## Related Documentation
 
-- [Billing Core](./CORE.md)
-- [Usage Tracking](./USAGE.md)
-- [Plans Management](./PLANS.md)
-- [Redis Caching](../redis/CACHE.md)
-- [Rate Limiting](../redis/RATE-LIMITING.md)
+- [Billing & Usage](./BILLING-AND-USAGE.md)
+- [Usage Tracking](./USAGE-TRACKING.md)
+- [Plans Management](./BILLING-AND-USAGE.md)
+- [Redis](../services/REDIS.md)
+- [Rate Limiting](../security/RATE-LIMITING.md)
 
 ## Support
 

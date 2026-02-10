@@ -30,7 +30,7 @@
 
 **Impact**: Generating CI/CD error emails (does not affect functionality)
 
-**Solution**: See [CI/CD Setup Instructions](CI-CD-SETUP.md) for token configuration
+**Solution**: See CI/CD Setup Instructions for token configuration
 
 **Workaround**: Workflow can be temporarily disabled if token setup is deferred
 
@@ -314,7 +314,7 @@
 ### Immediate (Before Phase 1)
 
 1. **Configure HOMEBREW_TAP_TOKEN** (stops CI/CD error emails)
-   - See: [CI/CD Setup Instructions](CI-CD-SETUP.md)
+   - See: CI/CD Setup Instructions
    - Takes 5 minutes
    - Resolves all CI/CD error emails
 

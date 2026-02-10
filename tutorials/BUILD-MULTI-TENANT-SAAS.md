@@ -824,7 +824,7 @@ You've learned:
 
 **Next:** Deploy your SaaS and scale to thousands of tenants!
 
-See the [SaaS Starter Example](../../examples/02-saas-starter/) for complete working code.
+See the [SaaS Starter Example](../examples/projects/02-saas-starter/README.md) for complete working code.
 
 ---
 

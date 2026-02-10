@@ -567,10 +567,10 @@ nself doctor                          # Diagnostics
 
 ### Security Resources
 
-- [nself Security Documentation](security/README.md)
-- [SQL Injection Prevention](security/SQL-SAFETY.md)
-- [Input Validation Reference](security/VALIDATION_FUNCTIONS_REFERENCE.md)
-- [Dependency Scanning](security/DEPENDENCY-SCANNING.md)
+- [nself Security Documentation](README.md)
+- [SQL Injection Prevention](SQL-SAFETY.md)
+- [Input Validation Reference](VALIDATION_FUNCTIONS_REFERENCE.md)
+- [Dependency Scanning](DEPENDENCY-SCANNING.md)
 
 ---
 

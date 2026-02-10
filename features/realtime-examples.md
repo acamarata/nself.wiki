@@ -669,4 +669,4 @@ channel
 
 For more examples, see:
 - [Real-time Documentation](./REALTIME.md)
-- [Client SDK Reference](./client-sdks.md)
+- Client SDK Reference

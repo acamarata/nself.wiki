@@ -3009,11 +3009,11 @@ df -h /var/lib/nself/storage
 
 ## Additional Resources
 
-- [White-Label Architecture Documentation](architecture/WHITE-LABEL-ARCHITECTURE.md)
-- [Multi-Tenant Guide](guides/MULTI-TENANT-SETUP.md)
-- [Security Best Practices](security/BEST-PRACTICES.md)
-- [Performance Optimization](performance/OPTIMIZATION.md)
-- [API Documentation](api/BRANDING-API.md)
+- [White-Label Architecture Documentation](../architecture/WHITE-LABEL-ARCHITECTURE.md)
+- [Multi-Tenant Guide](../architecture/MULTI-TENANCY.md)
+- [Security Best Practices](../security/SECURITY-BEST-PRACTICES.md)
+- [Performance Optimization](../performance/PERFORMANCE-OPTIMIZATION-V0.9.8.md)
+- [API Documentation](../reference/api/WHITE-LABEL-API.md)
 
 ---
 

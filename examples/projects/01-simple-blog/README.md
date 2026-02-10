@@ -52,7 +52,7 @@ A minimal blog application demonstrating core nself features. Perfect for learni
 
 ### Prerequisites
 
-- nself installed ([Installation Guide](../../docs/installation/))
+- nself installed ([Installation Guide](../../../getting-started/Installation.md))
 - Docker and Docker Compose
 - Node.js 18+ (for frontend development)
 
@@ -460,8 +460,8 @@ Once you've completed this example:
 ## Resources
 
 - **Tutorial:** [TUTORIAL.md](./TUTORIAL.md)
-- **API Docs:** [docs/API.md](./docs/API.md)
-- **nself Docs:** [../../docs/](../../docs/)
+- **API Docs:** docs/API.md
+- **nself Docs:** [nself Documentation](../../../README.MD)
 - **Hasura Docs:** https://hasura.io/docs/
 
 ## Support
@@ -471,7 +471,7 @@ Once you've completed this example:
 
 ## License
 
-MIT License - See [LICENSE](../../LICENSE)
+MIT License - See LICENSE
 
 ---
 

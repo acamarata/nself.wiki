@@ -13,7 +13,7 @@ Core infrastructure that every nself project needs:
 
 ### [Optional Services](SERVICES_OPTIONAL) (Variable)
 Additional services you can enable based on your needs:
-- **[Monitoring Bundle](MONITORING_BUNDLE)** - Complete observability stack (10 services total)
+- **[Monitoring Bundle](MONITORING-BUNDLE)** - Complete observability stack (10 services total)
   - Prometheus, Grafana, Loki, Promtail, Tempo, Alertmanager
   - cAdvisor, Node Exporter, Postgres Exporter, Redis Exporter
 - **[nself Admin](NSELF_ADMIN)** - Web-based management interface for your entire deployment
@@ -115,11 +115,11 @@ After starting, services are available at:
 1. Review [Required Services](SERVICES_REQUIRED) to understand core components
 2. Explore [Optional Services](SERVICES_OPTIONAL) for additional capabilities
 3. Learn about [Custom Services](SERVICES_CUSTOM) to build your own backends
-4. Check [Monitoring Bundle](MONITORING_BUNDLE) for observability setup
+4. Check [Monitoring Bundle](MONITORING-BUNDLE) for observability setup
 
 ## Related Documentation
 
-- [Environment Configuration](ENVIRONMENT-VARIABLES)
-- [Docker Compose Structure](ARCHITECTURE)
-- [Service Templates](SERVICE_TEMPLATES)
-- [Networking & Routing](ARCHITECTURE)
+- [Environment Configuration](../configuration/ENVIRONMENT-VARIABLES)
+- [Docker Compose Structure](../architecture/ARCHITECTURE)
+- [Service Templates](SERVICE-TEMPLATES)
+- [Networking & Routing](../architecture/ARCHITECTURE)

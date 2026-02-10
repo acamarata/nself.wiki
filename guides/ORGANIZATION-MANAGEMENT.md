@@ -1441,10 +1441,10 @@ const syncFromHR = async () => {
 
 ## Related Documentation
 
-- [Multi-Tenant Guide](guides/MULTI-TENANT.md) - Tenant isolation and management
-- [Database Workflow Guide](guides/DATABASE-WORKFLOW.md) - Database operations
-- [Security Guide](guides/SECURITY.md) - Security best practices
-- [Deployment Architecture](guides/DEPLOYMENT-ARCHITECTURE.md) - Production setup
+- [Multi-Tenant Guide](../architecture/MULTI-TENANCY.md) - Tenant isolation and management
+- [Database Workflow Guide](DATABASE-WORKFLOW.md) - Database operations
+- [Security Guide](SECURITY.md) - Security best practices
+- [Deployment Architecture](DEPLOYMENT-ARCHITECTURE.md) - Production setup
 
 ## Troubleshooting
 

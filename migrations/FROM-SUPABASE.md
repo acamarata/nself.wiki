@@ -40,7 +40,7 @@ Supabase and nself both use PostgreSQL as their database foundation but differ s
 - **More powerful GraphQL** - Hasura vs. pg_graphql extension (schema stitching, remote schemas, actions)
 - **Advanced features** - Multi-tenancy, billing integration, plugin system
 - **Better real-time** - Full GraphQL subscriptions vs. Supabase Realtime channels
-- **Comprehensive CLI** - 56 commands for every operation
+- **Comprehensive CLI** - 31 top-level commands with 285+ subcommands for every operation
 - **Cost control** - Predictable self-hosting costs
 
 ### Key Differences

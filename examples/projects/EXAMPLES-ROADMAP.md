@@ -419,7 +419,7 @@ We welcome community-contributed examples!
 - Add tests
 - Create tutorial
 
-See [CONTRIBUTING.md](../CONTRIBUTING.md) for details.
+See [CONTRIBUTING.md](../../contributing/CONTRIBUTING.md) for details.
 
 ---
 

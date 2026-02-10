@@ -275,7 +275,7 @@ docker compose scale <service>=<count>
 
 - [Required Services Detail](SERVICES_REQUIRED)
 - [Optional Services Detail](SERVICES_OPTIONAL)
-- [Monitoring Bundle Detail](MONITORING_BUNDLE)
+- [Monitoring Bundle Detail](MONITORING-BUNDLE)
 - [Custom Services Guide](SERVICES_CUSTOM)
 - [Demo Setup](DEMO_SETUP)
 - [nself Admin](NSELF_ADMIN)

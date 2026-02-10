@@ -5,19 +5,30 @@
 **The Complete Self-Hosted Backend Platform**
 
 [![Version](https://img.shields.io/badge/version-0.9.8-blue.svg)](releases/v0.9.8.md)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](../LICENSE)
+[![License](https://img.shields.io/badge/license-Personal%20Free%20%7C%20Commercial-green.svg)](LICENSE.md)
 [![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Linux%20%7C%20WSL-lightgrey.svg)]()
 [![Status](https://img.shields.io/badge/status-stable-brightgreen.svg)]()
 
 *Deploy a complete backend in minutes, not days with ɳSelf.*
 
-**[Quick Start](getting-started/Quick-Start.md)** | **[Installation](getting-started/Installation.md)** | **[Documentation](README.md)** | **[GitHub](https://github.com/acamarata/nself)**
+**[Quick Start](getting-started/Quick-Start.md)** | **[Installation](getting-started/Installation.md)** | **[Commands](COMMANDS.md)** | **[Documentation](README.md)** | **[GitHub](https://github.com/acamarata/nself)**
 
 </div>
 
 ---
 
-> **✅ v0.9.8 Production Ready:** nself is production-ready with 80% test coverage, 100% documentation, and enterprise-grade features. Next: v0.9.9 (QA) → v1.0.0 LTS (Q1 2026). [View Roadmap](releases/ROADMAP.md)
+## What's New in v0.9.8
+
+> **Production Ready** - nself v0.9.8 is stable and production-grade. [View Release Notes](releases/v0.9.8.md)
+
+- **80% Test Coverage** - 700+ tests across unit, integration, and E2E
+- **Complete Documentation** - Every command and feature fully documented
+- **UX Polish** - Standardized errors, progress indicators, input validation
+- **Performance** - Build caching, batched operations, parallel execution
+- **Production Features** - Health endpoints, graceful shutdown, automated backups
+- **Security Hardened** - Full audit pass, SQL injection remediation, CSP headers
+
+**Next:** v0.9.9 (QA freeze) → v1.0.0 LTS | **[Full Roadmap](releases/ROADMAP.md)**
 
 ---
 
@@ -56,12 +67,30 @@ nself db schema apply schema.dbml # Import → migrate → seed
 | Get started in 5 minutes | **[Quick Start](getting-started/Quick-Start.md)** |
 | Install nself | **[Installation](getting-started/Installation.md)** |
 | Understand core concepts | **[Architecture](architecture/ARCHITECTURE.md)** |
-| Look up a command | **[Command Reference](commands/COMMANDS.md)** |
+| Look up a command | **[Commands Landing](COMMANDS.md)** |
+| View command runtime matrix | **[SPORT Command Matrix](commands/SPORT-COMMAND-MATRIX.md)** |
 | Configure my setup | **[Configuration](configuration/README.md)** |
 | Deploy to production | **[Deployment](deployment/README.md)** |
 | Fix a problem | **[Troubleshooting](guides/TROUBLESHOOTING.md)** |
 | See examples | **[Examples](examples/README.md)** |
 | Learn specific features | **[Tutorials](tutorials/README.md)** |
+
+---
+
+## SPORT Top-Level Categories
+
+| Category | Landing Page | Purpose |
+|---|---|---|
+| Getting Started | [getting-started/README.md](getting-started/README.md) | First install and first project |
+| Commands | [COMMANDS.md](COMMANDS.md) | Top-level command landing and index |
+| Command Matrix | [commands/SPORT-COMMAND-MATRIX.md](commands/SPORT-COMMAND-MATRIX.md) | Full runtime command coverage, including wrappers |
+| Architecture | [architecture/INDEX.md](architecture/INDEX.md) | System design and structure |
+| Configuration | [configuration/README.md](configuration/README.md) | `.env`, secrets, vault, startup options |
+| Deployment | [deployment/README.md](deployment/README.md) | Staging, production, infra workflows |
+| Services | [services/INDEX.md](services/INDEX.md) | Required, optional, monitoring, custom |
+| Security | [security/INDEX.md](security/INDEX.md) | Security guides and audits |
+| Testing & QA | [testing/README.md](testing/README.md) | Test strategy and quality artifacts |
+| Releases | [releases/INDEX.md](releases/INDEX.md) | Roadmap, release notes, changelog |
 
 ---
 
@@ -162,7 +191,7 @@ Build custom services in any language.
 **Go:** Gin, Fiber, Echo, gRPC
 **Others:** Rust, Java, PHP, Ruby, C#, Elixir
 
-**[View All Templates](services/SERVICE_TEMPLATES.md)**
+**[View All Templates](reference/SERVICE_TEMPLATES.md)**
 
 ---
 
@@ -214,10 +243,10 @@ nself tenant branding set-colors --primary #0066cc
 ## Documentation Structure
 
 ### 📚 Getting Started
-- **[Quick Start](guides/Quick-Start.md)** - Get running in 5 minutes
-- **[Installation](guides/Installation.md)** - Detailed installation
+- **[Quick Start](getting-started/Quick-Start.md)** - Get running in 5 minutes
+- **[Installation](getting-started/Installation.md)** - Detailed installation
 - **[Database Workflow](guides/DATABASE-WORKFLOW.md)** - DBML to production
-- **[FAQ](guides/FAQ.md)** - Frequently asked questions
+- **[FAQ](getting-started/FAQ.md)** - Frequently asked questions
 
 ### 🛠️ Core Concepts
 - **[Architecture](architecture/ARCHITECTURE.md)** - System design
@@ -225,8 +254,9 @@ nself tenant branding set-colors --primary #0066cc
 - **[Project Structure](architecture/PROJECT_STRUCTURE.md)** - File organization
 
 ### 💻 CLI Reference
-- **[All Commands](commands/COMMANDS.md)** - 150+ commands
-- **[Quick Reference](quick-reference/COMMAND-REFERENCE.md)** - Printable cheat sheet
+- **[All Commands](commands/COMMANDS.md)** - Command reference
+- **[SPORT Command Matrix](commands/SPORT-COMMAND-MATRIX.md)** - Runtime command coverage
+- **[Quick Reference](reference/COMMAND-REFERENCE.md)** - Printable cheat sheet
 - **[Core Commands](commands/README.md#core-commands)** - Essential commands
 
 ### ⚙️ Configuration
@@ -253,25 +283,8 @@ nself tenant branding set-colors --primary #0066cc
 - **[Security Audit](security/SECURITY-AUDIT.md)** - Audit results
 
 ### 📡 API Reference
-- **[API Overview](api/README.md)** - All APIs
+- **[API Overview](reference/api/README.md)** - All APIs
 - **[GraphQL API](architecture/API.md)** - Hasura GraphQL
-
----
-
-## What's New in v0.9.8
-
-### Production Ready Release
-
-nself v0.9.8 is production-ready with comprehensive testing, complete documentation, and enterprise features:
-
-- **80% Test Coverage** - 700+ tests across unit, integration, and E2E
-- **100% Documentation** - Every command and feature fully documented
-- **UX Polish** - Standardized errors, progress indicators, input validation
-- **Performance Optimized** - Build caching, batched operations, parallel execution
-- **Production Features** - Health endpoints, graceful shutdown, automated backups
-- **Quality Metrics** - Benchmarks, security audits, cross-platform verification
-
-**[v0.9.8 Release Notes](releases/v0.9.8.md)** | **[Full Roadmap](releases/ROADMAP.md)** | **[v1.0 Plan](releases/v1.0.0-PLAN.md)**
 
 ---
 
@@ -352,7 +365,11 @@ nself has been thoroughly audited for security vulnerabilities.
 - **[Report Issues](https://github.com/acamarata/nself/issues)**
 - **[Discussions](https://github.com/acamarata/nself/discussions)**
 - **[Plugin Registry](https://plugins.nself.org)**
+- **[Commands](COMMANDS.md)**
 - **[Roadmap](releases/ROADMAP.md)**
+- **[Changelog](releases/CHANGELOG.md)**
+- **[License](LICENSE.md)**
+- **[Root Structure Policy](ROOT-STRUCTURE-POLICY.md)**
 
 ---
 
@@ -368,10 +385,16 @@ We welcome contributions! Whether it's bug reports, feature requests, documentat
 
 <div align="center">
 
-**Version 0.9.8** · **February 2026** · **[Full Documentation](README.md)**
+**Version 0.9.8** · **February 2026**
 
 *ɳSelf - The complete self-hosted backend platform*
 
-**Path to v1.0**: [v0.9.9 Plan](releases/v0.9.9-PLAN.md) → [v1.0 Plan](releases/v1.0.0-PLAN.md)
+**Quick Links:** [Quick Start](getting-started/Quick-Start.md) · [Commands](COMMANDS.md) · [Roadmap](releases/ROADMAP.md)
+
+**Resources:** [Full Documentation](README.md) · [Changelog](releases/CHANGELOG.md) · [Security Audit](security/SECURITY-AUDIT.md) · [License](LICENSE.md)
+
+**Community:** [GitHub](https://github.com/acamarata/nself) · [Issues](https://github.com/acamarata/nself/issues) · [Discussions](https://github.com/acamarata/nself/discussions)
+
+**Path to v1.0:** [v0.9.9 Plan](releases/v0.9.9-PLAN.md) → [v1.0 Plan](releases/v1.0.0-PLAN.md)
 
 </div>

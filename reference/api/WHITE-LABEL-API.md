@@ -1087,7 +1087,7 @@ nself whitelabel email test <template-name> <recipient-email>
 
 **Prerequisites:**
 - Mail service configured (SMTP, SendGrid, MailPit, etc.)
-- See [Mail Configuration](../configuration/MAIL.md)
+- See [Mail Configuration](../../configuration/README.md)
 
 **Example:**
 ```bash
@@ -2172,11 +2172,11 @@ done
 
 ## See Also
 
-- [White-Label Configuration Guide](../configuration/WHITELABEL.md)
-- [Email Templates Guide](../guides/EMAIL-TEMPLATES.md)
-- [Theme Customization](../guides/THEMES.md)
-- [SSL Configuration](../configuration/SSL.md)
-- [DNS Setup](../guides/DNS-SETUP.md)
+- [White-Label Configuration Guide](../../guides/WHITE-LABEL-CUSTOMIZATION.md)
+- [Email Templates Guide](../../guides/EMAIL-TEMPLATES.md)
+- [Theme Customization](../../guides/THEMES.md)
+- [SSL Configuration](../../configuration/SSL.md)
+- [DNS Setup](../../guides/domain-selection-guide.md)
 
 ---
 

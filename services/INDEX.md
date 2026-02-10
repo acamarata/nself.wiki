@@ -5,6 +5,7 @@ Complete guide to all services available in ɳSelf.
 ## Overview
 
 - **[Services Overview](SERVICES.md)** - All available services
+- **[Service Comparison](SERVICE-COMPARISON.md)** - Decision matrix and resource guide
 - **[Service Reference](SERVICE_REFERENCE.md)** - Complete service reference
 - **[Service Templates](SERVICE-TEMPLATES.md)** - 40+ custom service templates
 

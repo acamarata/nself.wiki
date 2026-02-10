@@ -536,9 +536,9 @@ Tracking UX improvement impact:
 
 ## Related Documentation
 
-- [Error Handling Guide](ERROR-HANDLING-GUIDE.md)
-- [CLI Design Principles](CLI-DESIGN-PRINCIPLES.md)
-- [Testing Guide](TESTING-GUIDE.md)
+- [Error Handling Guide](ERROR-HANDLING.md)
+- CLI Design Principles
+- [Testing Guide](../testing/README.md)
 - [Command Reference](../commands/COMMAND-TREE-V1.md)
 
 ---

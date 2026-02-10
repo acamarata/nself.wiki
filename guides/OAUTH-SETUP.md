@@ -487,7 +487,7 @@ http://localhost:3100/oauth/google?redirect=/dashboard
 
 ## Frontend Integration
 
-See [Frontend Integration Guide](./OAUTH-FRONTEND-INTEGRATION.md) for detailed frontend setup.
+See [Frontend Integration Guide](OAUTH-COMPLETE-FLOWS.md) for detailed frontend setup.
 
 Quick example:
 
@@ -521,10 +521,10 @@ useEffect(() => {
 
 ## Next Steps
 
-- [Frontend Integration Guide](./OAUTH-FRONTEND-INTEGRATION.md)
+- [Frontend Integration Guide](OAUTH-COMPLETE-FLOWS.md)
 - [OAuth API Reference](../reference/api/OAUTH-API.md)
-- [OAuth CLI Reference](../commands/oauth.md)
-- [Security Best Practices](./OAUTH-SECURITY.md)
+- [OAuth CLI Reference](../commands/OAUTH.md)
+- [Security Best Practices](../security/SECURITY-BEST-PRACTICES.md)
 
 ---
 

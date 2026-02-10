@@ -393,6 +393,6 @@ deploy:
 ## Related Documentation
 
 - [Services Overview](SERVICES)
-- [Service Templates](SERVICE_TEMPLATES)
-- [Docker Compose Structure](ARCHITECTURE)
-- [Monitoring Bundle](MONITORING_BUNDLE)
+- [Service Templates](SERVICE-TEMPLATES)
+- [Docker Compose Structure](../architecture/ARCHITECTURE)
+- [Monitoring Bundle](MONITORING-BUNDLE)

@@ -382,4 +382,4 @@ my-project/
 - [nself staging](../commands/STAGING.md) - Staging commands
 - [nself prod](../commands/PROD.md) - Production commands
 - [nself deploy](../commands/DEPLOY.md) - Deployment commands
-- [Custom Services](../services/CUSTOM-SERVICES.md) - CS_N configuration
+- [Custom Services](../services/SERVICES_CUSTOM.md) - CS_N configuration

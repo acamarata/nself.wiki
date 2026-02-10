@@ -1,6 +1,6 @@
 # nself plugin - Plugin Management
 
-**Version 0.4.8** | Extend nself with third-party integrations
+**Version 0.9.8** | Extend nself with third-party integrations
 
 ---
 
@@ -1010,4 +1010,4 @@ curl https://raw.githubusercontent.com/acamarata/nself-plugins/main/registry.jso
 
 ---
 
-*Last Updated: January 2026 | Version 0.4.8*
+*Last Updated: January 2026 | Version 0.9.8*

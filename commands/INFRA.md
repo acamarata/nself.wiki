@@ -1314,9 +1314,9 @@ See [Command Tree](./COMMAND-TREE-V1.md) for full command structure.
 - [Deploy Commands](DEPLOY.md) - Deployment workflows
 - [Config Commands](CONFIG.md) - Configuration management
 - [Service Commands](SERVICE.md) - Service management
-- [Kubernetes Guide](../guides/KUBERNETES-DEPLOYMENT.md)
-- [Helm Guide](../guides/HELM-DEPLOYMENT.md)
-- [Multi-Cloud Guide](../guides/MULTI-CLOUD.md)
+- [Kubernetes Guide](../infrastructure/K8S-IMPLEMENTATION-GUIDE.md)
+- [Helm Guide](HELM.md)
+- [Multi-Cloud Guide](../deployment/CLOUD-PROVIDERS.md)
 
 ---
 

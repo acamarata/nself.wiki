@@ -2,7 +2,7 @@
 
 **Complete command hierarchy for nself v1.0**
 
-This is the authoritative command structure after consolidation from 79 → 32 top-level commands.
+This is the authoritative command structure after consolidation from 79 → 31 top-level commands.
 
 **New in v0.9.6:**
 - `destroy` - Safe infrastructure destruction with selective targeting

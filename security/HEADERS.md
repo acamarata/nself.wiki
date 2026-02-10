@@ -619,9 +619,9 @@ Use this checklist for production deployments:
 
 ## Related Documentation
 
-- [SSL/TLS Configuration](ssl-letsencrypt.md)
-- [Firewall Configuration](firewall.md)
-- [Security Checklist](checklist.md)
+- [SSL/TLS Configuration](../configuration/SSL.md)
+- [Firewall Configuration](SECURITY-BEST-PRACTICES.md)
+- [Security Checklist](SECURITY-BEST-PRACTICES.md)
 - Security Audit Report (see project documentation)
 
 ## Further Reading

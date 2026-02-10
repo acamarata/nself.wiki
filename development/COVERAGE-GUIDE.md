@@ -375,7 +375,7 @@ open coverage/reports/html/index.html
 **Solution**:
 ```bash
 # Fix failing tests first
-./src/tests/run-all-tests.sh
+./src/tests/run-tests.sh
 
 # Then collect coverage
 ./src/scripts/coverage/collect-coverage.sh

@@ -176,7 +176,7 @@ nself deploy prod
 
 > **v0.9.7+:** Environment commands moved to `nself config env`. Old syntax `nself env` still works.
 
-See [Deployment Guide](Deployment.md) for complete instructions.
+See [Deployment Guide](../guides/Deployment.md) for complete instructions.
 
 ---
 
@@ -325,7 +325,7 @@ nself trust              # Trust SSL certs
 
 ## Help
 
-- **[Troubleshooting](TROUBLESHOOTING.md)** - Common issues
+- **[Troubleshooting](../guides/TROUBLESHOOTING.md)** - Common issues
 - **[GitHub Issues](https://github.com/acamarata/nself/issues)** - Report bugs
 - **[Discussions](https://github.com/acamarata/nself/discussions)** - Ask questions
 

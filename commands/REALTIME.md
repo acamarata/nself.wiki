@@ -931,9 +931,9 @@ nself migrate from-supabase realtime
 ## See Also
 
 - [Real-Time Features Guide](../guides/REALTIME-FEATURES.md)
-- [WebSocket API Reference](../reference/api/WEBSOCKET-API.md)
-- [Database Subscriptions](../guides/DATABASE-SUBSCRIPTIONS.md)
-- [Presence Tracking](../guides/PRESENCE-TRACKING.md)
+- [API Reference](../reference/api/README.md)
+- [Database Workflow](../guides/DATABASE-WORKFLOW.md)
+- [Real-Time Examples](../guides/REALTIME-FEATURES.md)
 - [nself status](./STATUS.md)
 
 ---

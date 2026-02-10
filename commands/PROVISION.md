@@ -1,6 +1,6 @@
 # nself provision - Server Provisioning
 
-**Version 0.4.8** | Provision cloud servers
+**Version 0.9.8** | Provision cloud servers
 
 ---
 
@@ -37,7 +37,7 @@ nself provision --config server.json
 | Hetzner | `--provider hetzner` |
 | Vultr | `--provider vultr` |
 
-See [providers](../providers/PROVIDERS-COMPLETE.md) for full list.
+See [providers](../guides/PROVIDERS-COMPLETE.md) for full list.
 
 ---
 

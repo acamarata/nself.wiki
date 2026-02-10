@@ -4,7 +4,7 @@ Optional services extend your ɳSelf deployment with additional capabilities. En
 
 ## Service Categories
 
-### [Monitoring Bundle](MONITORING_BUNDLE) (10 services)
+### [Monitoring Bundle](MONITORING-BUNDLE) (10 services)
 Complete observability stack with metrics, logs, traces, and alerting.
 **Note:** This is a bundle of 10 optional services that can be enabled together.
 
@@ -237,4 +237,4 @@ NSELF_ADMIN_ENABLED=true
 - [Services Overview](SERVICES)
 - [Required Services](SERVICES_REQUIRED)
 - [Custom Services](SERVICES_CUSTOM)
-- [Monitoring Bundle](MONITORING_BUNDLE)
+- [Monitoring Bundle](MONITORING-BUNDLE)

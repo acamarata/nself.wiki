@@ -1178,7 +1178,7 @@ ERROR: could not access file "pg_hba.conf": Permission denied
 ## Related Documentation
 
 - [Error Messages Reference](ERROR-MESSAGES.md)
-- [Performance Tuning](../guides/PERFORMANCE-TUNING.md)
+- [Performance Tuning](../development/PERFORMANCE-BENCHMARKS.md)
 - [Security Guide](../security/README.md)
 - [Monitoring Guide](../guides/MONITORING-COMPLETE.md)
 

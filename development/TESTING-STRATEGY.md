@@ -120,7 +120,7 @@ Comprehensive testing approach for production-ready quality.
 
 ```bash
 # Run all tests
-bash src/tests/run-all-tests.sh
+bash src/tests/run-tests.sh
 
 # Run specific test category
 bash src/tests/unit/run-unit-tests.sh
@@ -277,4 +277,4 @@ test_tenant_isolation() {
 **See Also:**
 - [Quality Metrics](./QUALITY-METRICS.md)
 - [Performance Benchmarks](./PERFORMANCE-BENCHMARKS.md)
-- [CI/CD Configuration](../.github/workflows/)
+- CI/CD Configuration

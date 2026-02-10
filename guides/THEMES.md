@@ -886,10 +886,10 @@ project/
 
 ## Related Documentation
 
-- [White-Label Branding](./BRANDING.md)
-- [Custom Domains](./DOMAINS.md)
+- [White-Label Branding](./BRANDING-SYSTEM.md)
+- [Custom Domains](../tutorials/CUSTOM-DOMAINS.md)
 - [Email Templates](./EMAIL-TEMPLATES.md)
-- [Database Schema](../database/WHITELABEL-SCHEMA.md)
+- Database Schema
 
 ## Support
 

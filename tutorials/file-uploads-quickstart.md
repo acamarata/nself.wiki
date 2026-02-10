@@ -423,7 +423,7 @@ nself restart
 
 ### Add Storage Quotas
 
-See [Storage Quotas Guide](../guides/storage-quotas.md) for implementing per-user storage limits.
+See [Storage Quotas Guide](../guides/QUOTAS.md) for implementing per-user storage limits.
 
 ### Production Deployment
 
@@ -493,7 +493,7 @@ Need help?
 
 ## What's Next?
 
-- [Advanced Upload Features](../guides/advanced-upload-features.md)
-- [CDN Integration](../deployment/cdn-setup.md)
-- [Image Optimization](../guides/image-optimization.md)
-- [Video Processing](../guides/video-processing.md)
+- [File Upload Pipeline](../features/file-upload-pipeline.md)
+- [File Upload Security](../security/file-upload-security.md)
+- [File Upload Examples](../guides/file-upload-examples.md)
+- [Production Deployment](../deployment/PRODUCTION-DEPLOYMENT.md)

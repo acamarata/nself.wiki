@@ -35,7 +35,7 @@ Master the essential workflows:
 
 ### Security & Production
 - **[Security](SECURITY.md)** - Production security best practices
-- **[SSL/TLS Setup](../security/SSL-SETUP.md)** - Certificate management
+- **[SSL/TLS Setup](../configuration/SSL.md)** - Certificate management
 - **[Secrets Management](../configuration/SECRETS-MANAGEMENT.md)** - Handling sensitive data
 
 ---
@@ -93,7 +93,7 @@ When things go wrong:
 
 ### Security
 - [Security](SECURITY.md)
-- [SSL/TLS Setup](../security/SSL-SETUP.md)
+- [SSL/TLS Setup](../configuration/SSL.md)
 - [Secrets Management](../configuration/SECRETS-MANAGEMENT.md)
 
 ---
