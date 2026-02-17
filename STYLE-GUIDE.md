@@ -109,7 +109,7 @@ When a new version is released, update:
 Use this format for version-specific notes:
 
 ```markdown
-> **v0.9.8:** Brief note about change. [Link to details](path/to/doc.md)
+> **v0.9.8:** Brief note about change. 
 ```
 
 **Example**:
@@ -386,11 +386,11 @@ Use **relative paths** from current file:
 ```markdown
 [Quick Start](getting-started/Quick-Start.md)
 [Database Commands](commands/DB.md)
-[View Architecture](../architecture/ARCHITECTURE.md)
+[View Architecture](/architecture/ARCHITECTURE.md)
 ```
 
 **DO NOT use**:
-- ❌ Absolute paths: `/docs/getting-started/Quick-Start.md`
+- ❌ Absolute paths: `/do../getting-started/Quick-Start.md`
 - ❌ URLs: `https://github.com/acamarata/nself/blob/main/docs/...`
 
 ### External Links
@@ -548,8 +548,8 @@ Brief description of what's in this directory.
 
 ## Contents
 
-- [File 1](file1.md) - Description
-- [File 2](file2.md) - Description
+- [File 1](/configuration/DATABASE.md) - Description
+- [File 2](/commands/tenant/README.md) - Description
 ```
 
 ---
@@ -650,8 +650,8 @@ nself/migrations/
 
 ## Next Steps
 
-- [Seeding Data](DB.md#seeding)
-- [Backup & Restore](../guides/BACKUP_GUIDE.md)
+- [Seeding Data](/commands/db/README.md#seeding)
+- [Backup & Restore](/guides/BACKUP-RECOVERY.md)
 ````
 
 ---
