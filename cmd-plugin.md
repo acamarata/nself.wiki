@@ -20,7 +20,7 @@ Unknown subcommands are proxied to the matching plugin binary: `nself plugin ai 
 
 | Subcommand | Description |
 |------------|-------------|
-| `install <name>` | Install a plugin (license check enforced for pro plugins) |
+| `install <plugin> [plugin...]` | Install one or more plugins (license check enforced for pro plugins) |
 | `remove <name>` | Remove a plugin |
 | `update [name]` | Update a specific plugin, or all installed plugins if no name given |
 | `updates` | Check for available updates across all installed plugins |
@@ -35,9 +35,9 @@ Unknown subcommands are proxied to the matching plugin binary: `nself plugin ai 
 
 | Flag | Default | Description |
 |------|---------|-------------|
-| `--key` | `""` | License key for pro plugins |
-| `--version` | `""` | Install a specific version |
-| `--force` | false | Remove even if other plugins depend on this one |
+| `--key` | `""` | License key for pro plugins (`install`) |
+| `--version` | `""` | Install a specific version (`install`) |
+| `--force` | false | `install`: required when `NSELF_LICENSE_SKIP_VERIFY=1` is set; `remove`: remove even if dependents exist |
 | `--keep-data` | false | Preserve database data when removing |
 | `--installed` | false | Show only installed plugins (for `list`) |
 | `--category` | `""` | Filter by category (for `list`) |
@@ -58,6 +58,9 @@ nself plugin list --category ai
 
 # Install a free plugin
 nself plugin install notify
+
+# Install multiple plugins in one command
+nself plugin install ai claw mux
 
 # Install a pro plugin (uses saved license key)
 nself plugin install ai
