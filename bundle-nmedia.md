@@ -1,4 +1,6 @@
-# nMedia Plugin Bundle
+# nTV Plugin Bundle
+
+> **Note:** This bundle was renamed from nMedia to nTV on 2026-04-18. The canonical page is [bundle-ntv](bundle-ntv). This page is preserved for search continuity and will be removed in a future cleanup.
 
 ## Contents
 
