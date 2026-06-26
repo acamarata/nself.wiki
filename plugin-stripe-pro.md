@@ -7,20 +7,16 @@
 | Tier | Monthly | Annual | Includes this plugin? |
 |------|---------|--------|----------------------|
 | Free | $0 | $0 | No |
-| Basic | $0.99/mo | $9.99/yr | Yes |
-| Pro | $1.99/mo | $19.99/yr | Yes |
-| Elite | $4.99/mo | $49.99/yr | Yes |
-| Business | $9.99/mo | $99.99/yr | Yes |
-| Business+ | $49.99/mo | $499.99/yr | Yes |
-| Enterprise | $99.99/mo | $999.99/yr | Yes |
+| Any bundle | $0.99/mo | $9.99/yr | If stripe-pro is in that bundle |
+| ɳSelf+ | $3.99/mo | $39.99/yr | Yes — all bundles + all apps |
 
-**Minimum tier:** Basic (this is a `tier: pro` plugin per F07-PRICING-TIERS).
+**Minimum tier:** Any bundle subscription that includes stripe-pro, or ɳSelf+.
 
 ## Bundle membership
 
-Not currently in a named bundle. Purchase any tier subscription (Basic and up) for access.
+Not currently in a named bundle. Requires ɳSelf+ ($3.99/mo or $39.99/yr) for standalone access.
 
-Or get all bundles + all apps via **ɳSelf+** ($49.99/yr).
+Or get all bundles + all apps via **ɳSelf+** ($3.99/mo · $39.99/yr).
 
 ## Install
 
@@ -34,7 +30,7 @@ The license is validated against `ping.nself.org/license/validate`. Tier is chec
 
 ## Description
 
-Stripe Pro extends the standard `stripe` plugin (port 3070) with full webhook coverage, the Stripe customer portal, checkout session API, and 24 synced tables. Webhooks are signature-verified, persisted, and fanned out to downstream tables so your application has a complete local replica of billing activity without hitting the Stripe API.
+Stripe Pro extends the standard `stripe` plugin (port 3740) with full webhook coverage, the Stripe customer portal, checkout session API, and 24 synced tables. Webhooks are signature-verified, persisted, and fanned out to downstream tables so your application has a complete local replica of billing activity without hitting the Stripe API.
 
 The plugin tracks customers, subscriptions, invoices, payment intents, products, prices, refunds, disputes, coupons, trials, tax rates, and more. With 24 synced tables, you can query all billing data directly via Hasura GraphQL for custom dashboards, billing portals, and reconciliation reports.
 
@@ -42,8 +38,8 @@ The plugin tracks customers, subscriptions, invoices, payment intents, products,
 
 | Env Var | Default | Description |
 |---------|---------|-------------|
-| `STRIPE_PORT` | `3070` | Stripe pro service port |
-| `STRIPE_SECRET_KEY` | — | Stripe secret key (`sk_live_...` or `sk_test_...`) |
+| `STRIPE_PORT` | `3740` | Stripe pro service port |
+| `STRIPE_API_KEY` | — | Stripe secret key (`sk_live_...` or `sk_test_...`) |
 | `STRIPE_WEBHOOK_SECRET` | — | Webhook endpoint signing secret |
 | `STRIPE_PORTAL_RETURN_URL` | — | Customer portal return URL |
 
@@ -51,7 +47,7 @@ The plugin tracks customers, subscriptions, invoices, payment intents, products,
 
 | Port | Purpose |
 |------|---------|
-| 3070 | Stripe pro REST API and webhook receiver |
+| 3740 | Stripe pro REST API and webhook receiver |
 
 ## Database Schema
 
